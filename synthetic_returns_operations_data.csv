@@ -1,0 +1,1201 @@
+Return_ID,Created_Date,Order_ID,Category,Return_Reason,Sales_Channel,Refund_Amount_INR,Current_Status,Cycle_Time_Days,Assigned_Team,Within_3_Day_Target
+RET-01127,2025-01-01,ORD-973499,Home,Size/fit,Mobile App,24566,Inspection Pending,2.0,Finance,Yes
+RET-00548,2025-01-01,ORD-765617,Fashion,Late delivery,Mobile App,11046,Refunded,4.8,Warehouse,No
+RET-00621,2025-01-02,ORD-770607,Electronics,Changed mind,Mobile App,8543,Refunded,5.4,Finance,No
+RET-01199,2025-01-02,ORD-145925,Home,Not as described,Marketplace,32406,Refunded,4.7,Warehouse,No
+RET-00777,2025-01-02,ORD-852918,Home,Changed mind,Website,34684,In Transit,6.1,Warehouse,No
+RET-00581,2025-01-02,ORD-519243,Fashion,Changed mind,Website,25952,Refunded,8.0,Finance,No
+RET-00095,2025-01-02,ORD-661826,Fashion,Not as described,Marketplace,11931,In Transit,7.3,Customer Support,No
+RET-01015,2025-01-02,ORD-677833,Sports,Damaged,Mobile App,20639,Refunded,3.5,Returns Ops,No
+RET-00465,2025-01-03,ORD-623210,Fashion,Size/fit,Website,16508,Refunded,6.1,Warehouse,No
+RET-00773,2025-01-03,ORD-298551,Fashion,Not as described,Mobile App,20413,Refunded,5.3,Warehouse,No
+RET-01009,2025-01-03,ORD-123100,Fashion,Size/fit,Mobile App,12703,Inspection Pending,2.5,Customer Support,Yes
+RET-00842,2025-01-04,ORD-157725,Electronics,Damaged,Marketplace,11141,Inspection Pending,4.4,Warehouse,No
+RET-00335,2025-01-04,ORD-419378,Electronics,Changed mind,Mobile App,33084,Rejected,5.0,Warehouse,No
+RET-00595,2025-01-05,ORD-131265,Beauty,Damaged,Marketplace,2936,Refunded,6.7,Returns Ops,No
+RET-00405,2025-01-06,ORD-101190,Home,Size/fit,Mobile App,30257,Refunded,5.4,Returns Ops,No
+RET-01013,2025-01-06,ORD-711784,Beauty,Size/fit,Website,10197,Refunded,3.5,Finance,No
+RET-00628,2025-01-06,ORD-868356,Beauty,Size/fit,Mobile App,27862,Refunded,4.6,Customer Support,No
+RET-00750,2025-01-07,ORD-328315,Electronics,Late delivery,Mobile App,12729,Refunded,6.7,Returns Ops,No
+RET-00885,2025-01-07,ORD-253334,Electronics,Changed mind,Mobile App,19131,Refunded,5.5,Customer Support,No
+RET-00544,2025-01-07,ORD-687778,Fashion,Late delivery,Website,15132,Refunded,2.8,Customer Support,Yes
+RET-00812,2025-01-07,ORD-986512,Beauty,Damaged,Marketplace,31741,Refunded,2.4,Returns Ops,Yes
+RET-01042,2025-01-08,ORD-928175,Electronics,Late delivery,Website,34487,Refunded,3.9,Customer Support,No
+RET-00540,2025-01-09,ORD-733288,Fashion,Size/fit,Marketplace,15361,Refunded,4.9,Returns Ops,No
+RET-00111,2025-01-09,ORD-877545,Beauty,Late delivery,Website,7356,In Transit,2.5,Customer Support,Yes
+RET-00655,2025-01-09,ORD-831536,Beauty,Not as described,Website,10084,Refunded,6.7,Returns Ops,No
+RET-00270,2025-01-09,ORD-294184,Beauty,Changed mind,Marketplace,18573,Inspection Pending,4.6,Returns Ops,No
+RET-00097,2025-01-10,ORD-970244,Electronics,Damaged,Marketplace,16182,Rejected,6.4,Finance,No
+RET-00124,2025-01-10,ORD-417294,Home,Wrong item,Website,30159,Refunded,6.0,Warehouse,No
+RET-01176,2025-01-11,ORD-732494,Home,Wrong item,Mobile App,19121,Refunded,5.3,Customer Support,No
+RET-00715,2025-01-11,ORD-723206,Fashion,Not as described,Marketplace,23151,Refunded,9.4,Warehouse,No
+RET-00430,2025-01-11,ORD-442643,Fashion,Wrong item,Marketplace,7082,Refunded,7.4,Returns Ops,No
+RET-01055,2025-01-12,ORD-167781,Beauty,Size/fit,Marketplace,6904,Refunded,1.3,Returns Ops,Yes
+RET-00546,2025-01-12,ORD-528948,Beauty,Wrong item,Website,33861,Refund Failed,3.5,Returns Ops,No
+RET-00234,2025-01-12,ORD-175782,Fashion,Late delivery,Website,12870,Refunded,0.5,Customer Support,Yes
+RET-00028,2025-01-12,ORD-941573,Fashion,Wrong item,Mobile App,18117,Refund Failed,5.6,Customer Support,No
+RET-00828,2025-01-12,ORD-369364,Fashion,Damaged,Marketplace,12914,Refunded,9.2,Customer Support,No
+RET-00971,2025-01-13,ORD-197942,Beauty,Not as described,Marketplace,13449,Inspection Pending,3.8,Returns Ops,No
+RET-00047,2025-01-13,ORD-255052,Home,Damaged,Marketplace,19610,Refunded,5.3,Returns Ops,No
+RET-01022,2025-01-13,ORD-169758,Fashion,Not as described,Mobile App,33406,Refunded,3.5,Returns Ops,No
+RET-00110,2025-01-13,ORD-122567,Fashion,Not as described,Mobile App,18755,Refunded,9.1,Customer Support,No
+RET-00530,2025-01-14,ORD-924887,Sports,Changed mind,Mobile App,22339,Inspection Pending,7.0,Returns Ops,No
+RET-00579,2025-01-14,ORD-723202,Home,Changed mind,Marketplace,31933,Rejected,3.6,Finance,No
+RET-00797,2025-01-14,ORD-661575,Electronics,Wrong item,Mobile App,22369,Inspection Pending,7.2,Customer Support,No
+RET-00712,2025-01-14,ORD-113493,Electronics,Wrong item,Mobile App,25143,Refunded,5.5,Customer Support,No
+RET-00826,2025-01-14,ORD-237746,Beauty,Wrong item,Mobile App,31924,Refund Failed,9.8,Finance,No
+RET-01126,2025-01-14,ORD-283510,Fashion,Size/fit,Website,24261,Refunded,4.7,Finance,No
+RET-00476,2025-01-14,ORD-898599,Sports,Not as described,Marketplace,20287,Refunded,5.6,Customer Support,No
+RET-00109,2025-01-15,ORD-614041,Home,Wrong item,Mobile App,25248,Refunded,6.9,Finance,No
+RET-00728,2025-01-15,ORD-544888,Sports,Changed mind,Mobile App,33063,Refunded,3.8,Finance,No
+RET-00207,2025-01-15,ORD-949924,Beauty,Late delivery,Mobile App,6554,Refunded,9.4,Warehouse,No
+RET-00749,2025-01-15,ORD-713583,Home,Size/fit,Website,8803,Refunded,4.1,Returns Ops,No
+RET-01136,2025-01-15,ORD-988574,Electronics,Wrong item,Marketplace,34245,Refunded,6.4,Customer Support,No
+RET-01002,2025-01-15,ORD-612891,Fashion,Not as described,Mobile App,31879,Rejected,7.6,Warehouse,No
+RET-01100,2025-01-15,ORD-695789,Home,Late delivery,Marketplace,21862,Inspection Pending,2.5,Customer Support,Yes
+RET-00768,2025-01-16,ORD-328948,Sports,Not as described,Mobile App,5974,Refunded,4.7,Finance,No
+RET-00374,2025-01-16,ORD-305049,Sports,Size/fit,Mobile App,11177,Refunded,8.7,Customer Support,No
+RET-00393,2025-01-16,ORD-606200,Home,Late delivery,Website,32617,Refund Failed,8.7,Customer Support,No
+RET-00778,2025-01-16,ORD-479702,Sports,Damaged,Mobile App,8437,Refunded,3.2,Finance,No
+RET-00481,2025-01-16,ORD-329539,Home,Size/fit,Website,454,Refunded,4.1,Returns Ops,No
+RET-01183,2025-01-17,ORD-898857,Fashion,Not as described,Marketplace,17036,Refunded,9.1,Returns Ops,No
+RET-01091,2025-01-18,ORD-592493,Sports,Changed mind,Website,22122,Rejected,2.5,Returns Ops,Yes
+RET-00116,2025-01-18,ORD-526733,Beauty,Late delivery,Marketplace,1741,Rejected,5.5,Returns Ops,No
+RET-01004,2025-01-19,ORD-391039,Sports,Not as described,Mobile App,25552,Refund Failed,7.2,Customer Support,No
+RET-00220,2025-01-19,ORD-853497,Electronics,Wrong item,Website,3213,In Transit,6.3,Returns Ops,No
+RET-00205,2025-01-19,ORD-818353,Electronics,Wrong item,Website,20529,Refunded,9.5,Warehouse,No
+RET-00510,2025-01-20,ORD-759844,Electronics,Not as described,Website,4158,In Transit,5.2,Customer Support,No
+RET-00046,2025-01-21,ORD-356606,Sports,Changed mind,Marketplace,28011,Refunded,6.0,Customer Support,No
+RET-00566,2025-01-21,ORD-161246,Beauty,Wrong item,Website,15440,Inspection Pending,3.1,Finance,No
+RET-00788,2025-01-22,ORD-188327,Fashion,Size/fit,Marketplace,30396,Refunded,8.4,Returns Ops,No
+RET-00043,2025-01-22,ORD-646163,Beauty,Wrong item,Mobile App,14605,Refunded,5.1,Returns Ops,No
+RET-00215,2025-01-22,ORD-832956,Home,Changed mind,Marketplace,30189,Refund Failed,0.5,Warehouse,Yes
+RET-00664,2025-01-22,ORD-368657,Home,Late delivery,Mobile App,4081,Refunded,8.5,Returns Ops,No
+RET-01046,2025-01-23,ORD-425180,Electronics,Not as described,Marketplace,20950,Refunded,3.7,Warehouse,No
+RET-00126,2025-01-23,ORD-476574,Home,Changed mind,Marketplace,8220,Refunded,3.9,Returns Ops,No
+RET-00141,2025-01-23,ORD-811538,Electronics,Wrong item,Mobile App,24646,Refunded,5.0,Finance,No
+RET-00878,2025-01-24,ORD-488597,Home,Wrong item,Marketplace,29368,Refunded,7.3,Returns Ops,No
+RET-00872,2025-01-24,ORD-285564,Fashion,Not as described,Mobile App,29110,Rejected,6.8,Finance,No
+RET-00975,2025-01-24,ORD-374075,Sports,Damaged,Marketplace,23756,Inspection Pending,10.4,Returns Ops,No
+RET-00186,2025-01-24,ORD-188922,Home,Changed mind,Marketplace,29418,Inspection Pending,3.2,Returns Ops,No
+RET-00229,2025-01-24,ORD-171393,Sports,Changed mind,Website,25334,In Transit,4.0,Customer Support,No
+RET-00480,2025-01-24,ORD-954582,Beauty,Wrong item,Marketplace,3640,Refunded,2.9,Finance,Yes
+RET-00456,2025-01-26,ORD-571915,Sports,Not as described,Mobile App,1782,In Transit,9.2,Returns Ops,No
+RET-00966,2025-01-26,ORD-833423,Beauty,Damaged,Marketplace,12354,Inspection Pending,4.8,Customer Support,No
+RET-00866,2025-01-26,ORD-834756,Beauty,Size/fit,Website,21463,Refunded,3.2,Returns Ops,No
+RET-00576,2025-01-26,ORD-338092,Electronics,Not as described,Marketplace,24813,Refunded,2.8,Finance,Yes
+RET-00915,2025-01-26,ORD-675416,Sports,Changed mind,Mobile App,24133,Refunded,4.0,Returns Ops,No
+RET-01070,2025-01-26,ORD-818533,Sports,Changed mind,Mobile App,10671,Refunded,1.3,Finance,Yes
+RET-00716,2025-01-27,ORD-111302,Beauty,Changed mind,Mobile App,22096,Refunded,9.0,Returns Ops,No
+RET-00017,2025-01-27,ORD-207751,Fashion,Late delivery,Marketplace,24806,Refunded,8.9,Customer Support,No
+RET-00748,2025-01-28,ORD-186038,Beauty,Changed mind,Mobile App,19084,Refunded,4.4,Warehouse,No
+RET-00235,2025-01-29,ORD-839542,Home,Not as described,Marketplace,15446,Refunded,6.6,Warehouse,No
+RET-00347,2025-01-29,ORD-449430,Electronics,Damaged,Website,15647,Refunded,5.2,Returns Ops,No
+RET-00584,2025-01-29,ORD-313284,Beauty,Damaged,Website,30396,Refunded,2.9,Warehouse,Yes
+RET-00258,2025-01-29,ORD-252445,Fashion,Size/fit,Mobile App,31192,Inspection Pending,7.8,Customer Support,No
+RET-00273,2025-01-29,ORD-442731,Beauty,Wrong item,Mobile App,27291,Refunded,3.9,Finance,No
+RET-00123,2025-01-29,ORD-583582,Beauty,Size/fit,Marketplace,11334,Refunded,4.6,Warehouse,No
+RET-01081,2025-01-29,ORD-157924,Beauty,Size/fit,Website,19787,Refunded,4.4,Returns Ops,No
+RET-01060,2025-01-29,ORD-504099,Home,Changed mind,Mobile App,34395,Refunded,3.8,Customer Support,No
+RET-00498,2025-01-29,ORD-346719,Beauty,Late delivery,Mobile App,20463,Refunded,6.2,Customer Support,No
+RET-00503,2025-01-30,ORD-475548,Electronics,Size/fit,Website,17556,Refunded,0.5,Returns Ops,Yes
+RET-00559,2025-01-30,ORD-360437,Home,Late delivery,Mobile App,30986,Refunded,4.0,Returns Ops,No
+RET-00642,2025-01-30,ORD-109304,Home,Size/fit,Marketplace,28486,Refunded,6.0,Finance,No
+RET-01085,2025-01-30,ORD-863088,Electronics,Late delivery,Website,6290,Rejected,5.6,Customer Support,No
+RET-00313,2025-01-31,ORD-176624,Home,Changed mind,Website,10618,Refunded,4.9,Warehouse,No
+RET-00366,2025-01-31,ORD-261103,Electronics,Size/fit,Website,30572,In Transit,8.9,Warehouse,No
+RET-00720,2025-01-31,ORD-498114,Home,Size/fit,Marketplace,9489,Refunded,2.0,Returns Ops,Yes
+RET-01135,2025-01-31,ORD-305314,Sports,Wrong item,Mobile App,32638,Refunded,4.5,Customer Support,No
+RET-00279,2025-02-01,ORD-825901,Beauty,Changed mind,Website,27548,Refunded,5.2,Returns Ops,No
+RET-00275,2025-02-01,ORD-391205,Fashion,Damaged,Mobile App,8119,In Transit,3.0,Warehouse,Yes
+RET-00668,2025-02-01,ORD-516286,Electronics,Damaged,Website,28777,Rejected,5.8,Finance,No
+RET-00399,2025-02-01,ORD-861818,Beauty,Size/fit,Mobile App,8535,Refunded,6.3,Finance,No
+RET-00133,2025-02-01,ORD-751061,Home,Size/fit,Website,7040,In Transit,9.4,Customer Support,No
+RET-00630,2025-02-01,ORD-988487,Beauty,Late delivery,Website,2901,Refunded,5.3,Warehouse,No
+RET-00372,2025-02-02,ORD-464025,Home,Changed mind,Mobile App,26943,Rejected,7.9,Finance,No
+RET-01177,2025-02-02,ORD-232894,Electronics,Late delivery,Marketplace,23207,Inspection Pending,4.6,Finance,No
+RET-00354,2025-02-02,ORD-828887,Fashion,Wrong item,Website,27291,Refunded,4.9,Warehouse,No
+RET-00289,2025-02-02,ORD-945987,Beauty,Damaged,Mobile App,9802,Refunded,9.6,Finance,No
+RET-00216,2025-02-02,ORD-821398,Sports,Late delivery,Marketplace,29122,In Transit,4.6,Customer Support,No
+RET-00067,2025-02-03,ORD-938159,Electronics,Not as described,Marketplace,8149,Refunded,2.9,Warehouse,Yes
+RET-00633,2025-02-03,ORD-425428,Home,Size/fit,Mobile App,29278,Refunded,8.0,Warehouse,No
+RET-00168,2025-02-03,ORD-179470,Fashion,Size/fit,Mobile App,20632,In Transit,7.5,Customer Support,No
+RET-00832,2025-02-03,ORD-984618,Fashion,Late delivery,Website,31216,In Transit,2.4,Warehouse,Yes
+RET-00474,2025-02-03,ORD-959650,Fashion,Not as described,Marketplace,13315,Refunded,6.7,Customer Support,No
+RET-00737,2025-02-03,ORD-138355,Sports,Late delivery,Mobile App,27824,In Transit,5.6,Finance,No
+RET-00092,2025-02-03,ORD-433887,Sports,Not as described,Mobile App,10288,Refunded,5.4,Finance,No
+RET-00090,2025-02-03,ORD-544128,Home,Late delivery,Website,31109,Refunded,2.1,Customer Support,Yes
+RET-00283,2025-02-03,ORD-445035,Sports,Damaged,Website,26252,Refunded,5.8,Warehouse,No
+RET-00077,2025-02-03,ORD-169777,Sports,Not as described,Website,4774,Rejected,5.6,Finance,No
+RET-00084,2025-02-03,ORD-112632,Sports,Changed mind,Website,1141,Refund Failed,5.0,Warehouse,No
+RET-00255,2025-02-04,ORD-716024,Beauty,Size/fit,Mobile App,28839,Refund Failed,2.5,Warehouse,Yes
+RET-00537,2025-02-04,ORD-904459,Fashion,Not as described,Website,5566,Refunded,7.7,Returns Ops,No
+RET-00485,2025-02-05,ORD-187345,Home,Wrong item,Mobile App,32081,Refunded,6.0,Finance,No
+RET-00789,2025-02-05,ORD-681797,Home,Changed mind,Website,32732,Refunded,1.5,Finance,Yes
+RET-00025,2025-02-06,ORD-280116,Beauty,Damaged,Website,8523,Refunded,5.9,Customer Support,No
+RET-00238,2025-02-06,ORD-741042,Fashion,Changed mind,Website,9292,Rejected,6.4,Customer Support,No
+RET-00316,2025-02-06,ORD-843872,Beauty,Not as described,Website,32963,Refunded,4.5,Warehouse,No
+RET-00947,2025-02-07,ORD-551179,Electronics,Wrong item,Website,18859,Refund Failed,4.4,Customer Support,No
+RET-00390,2025-02-07,ORD-552556,Sports,Late delivery,Marketplace,22388,Refunded,7.5,Returns Ops,No
+RET-00862,2025-02-07,ORD-239631,Beauty,Damaged,Mobile App,13824,Refunded,3.5,Customer Support,No
+RET-00298,2025-02-07,ORD-782004,Electronics,Size/fit,Mobile App,26973,Inspection Pending,9.1,Warehouse,No
+RET-00174,2025-02-08,ORD-719811,Fashion,Not as described,Mobile App,2590,Refunded,3.4,Finance,No
+RET-01083,2025-02-08,ORD-495485,Fashion,Changed mind,Mobile App,33643,Refunded,7.2,Warehouse,No
+RET-00409,2025-02-08,ORD-239743,Sports,Wrong item,Website,2708,Rejected,3.6,Finance,No
+RET-00542,2025-02-08,ORD-786329,Beauty,Late delivery,Mobile App,32707,Inspection Pending,3.8,Warehouse,No
+RET-00974,2025-02-08,ORD-315168,Electronics,Wrong item,Mobile App,30767,Refund Failed,7.9,Finance,No
+RET-00502,2025-02-09,ORD-314599,Sports,Wrong item,Mobile App,11898,Refunded,7.5,Returns Ops,No
+RET-00988,2025-02-09,ORD-446290,Sports,Size/fit,Website,14703,Refunded,5.9,Customer Support,No
+RET-01028,2025-02-09,ORD-413495,Sports,Changed mind,Mobile App,19092,Refunded,8.1,Customer Support,No
+RET-01058,2025-02-09,ORD-979395,Fashion,Wrong item,Mobile App,5503,In Transit,5.9,Returns Ops,No
+RET-00535,2025-02-09,ORD-522048,Fashion,Size/fit,Mobile App,28975,In Transit,6.0,Finance,No
+RET-00679,2025-02-10,ORD-311846,Beauty,Damaged,Mobile App,22123,Refunded,2.4,Warehouse,Yes
+RET-00285,2025-02-11,ORD-851855,Fashion,Changed mind,Website,11240,Refunded,6.9,Warehouse,No
+RET-00178,2025-02-11,ORD-524879,Beauty,Size/fit,Website,23639,In Transit,2.8,Warehouse,Yes
+RET-00764,2025-02-12,ORD-336306,Sports,Wrong item,Mobile App,32984,Rejected,5.2,Warehouse,No
+RET-00341,2025-02-12,ORD-249446,Home,Wrong item,Mobile App,30467,Refunded,4.7,Warehouse,No
+RET-00183,2025-02-12,ORD-898885,Sports,Not as described,Marketplace,26085,Inspection Pending,3.4,Warehouse,No
+RET-00811,2025-02-12,ORD-779823,Fashion,Size/fit,Marketplace,23688,In Transit,6.6,Customer Support,No
+RET-01150,2025-02-12,ORD-215763,Home,Changed mind,Mobile App,17582,Refunded,2.8,Customer Support,Yes
+RET-00568,2025-02-13,ORD-390142,Electronics,Not as described,Marketplace,33725,Rejected,3.4,Customer Support,No
+RET-01084,2025-02-13,ORD-827392,Fashion,Not as described,Website,1553,Refunded,9.4,Customer Support,No
+RET-00121,2025-02-14,ORD-624719,Electronics,Not as described,Website,33952,Refunded,3.8,Customer Support,No
+RET-00651,2025-02-14,ORD-898703,Fashion,Changed mind,Mobile App,34050,Refunded,4.1,Finance,No
+RET-01172,2025-02-14,ORD-536564,Sports,Not as described,Marketplace,1656,Refunded,6.0,Warehouse,No
+RET-01106,2025-02-15,ORD-626319,Electronics,Size/fit,Marketplace,10158,Refunded,7.1,Finance,No
+RET-00936,2025-02-15,ORD-901117,Sports,Late delivery,Marketplace,32701,Refunded,6.1,Finance,No
+RET-00752,2025-02-16,ORD-546891,Beauty,Not as described,Mobile App,13421,Rejected,5.0,Returns Ops,No
+RET-01112,2025-02-17,ORD-710258,Beauty,Not as described,Website,4933,Inspection Pending,4.0,Returns Ops,No
+RET-00333,2025-02-17,ORD-858361,Sports,Changed mind,Mobile App,8841,Refunded,5.7,Returns Ops,No
+RET-00529,2025-02-17,ORD-539686,Sports,Not as described,Mobile App,28405,Refund Failed,4.3,Warehouse,No
+RET-00802,2025-02-17,ORD-979802,Beauty,Wrong item,Mobile App,2015,Rejected,3.5,Customer Support,No
+RET-00439,2025-02-18,ORD-337065,Sports,Late delivery,Website,3504,Refunded,8.0,Finance,No
+RET-00596,2025-02-18,ORD-823663,Fashion,Not as described,Marketplace,27306,Refunded,4.0,Returns Ops,No
+RET-00475,2025-02-18,ORD-862203,Electronics,Changed mind,Mobile App,4302,Rejected,8.5,Customer Support,No
+RET-01155,2025-02-18,ORD-311819,Electronics,Not as described,Website,20052,Refunded,8.1,Warehouse,No
+RET-00005,2025-02-19,ORD-813431,Electronics,Late delivery,Marketplace,19610,Refunded,4.1,Warehouse,No
+RET-00128,2025-02-19,ORD-925000,Home,Changed mind,Website,32363,Refunded,4.9,Warehouse,No
+RET-01049,2025-02-19,ORD-352776,Sports,Size/fit,Mobile App,14493,Refund Failed,9.0,Finance,No
+RET-00572,2025-02-19,ORD-320745,Fashion,Not as described,Website,16976,Refunded,2.8,Returns Ops,Yes
+RET-00015,2025-02-19,ORD-208563,Fashion,Changed mind,Website,4999,Refunded,5.0,Finance,No
+RET-01134,2025-02-19,ORD-558904,Fashion,Not as described,Marketplace,19766,Refunded,5.4,Returns Ops,No
+RET-00991,2025-02-20,ORD-379527,Sports,Late delivery,Website,19174,Refunded,7.2,Customer Support,No
+RET-00151,2025-02-20,ORD-712182,Sports,Not as described,Marketplace,6274,Refunded,5.2,Finance,No
+RET-00740,2025-02-20,ORD-339175,Home,Late delivery,Mobile App,7586,Refunded,2.2,Warehouse,Yes
+RET-00738,2025-02-21,ORD-464543,Sports,Wrong item,Website,5411,In Transit,3.0,Finance,Yes
+RET-00901,2025-02-22,ORD-248591,Sports,Wrong item,Mobile App,13756,In Transit,4.1,Warehouse,No
+RET-00308,2025-02-22,ORD-653926,Beauty,Not as described,Marketplace,7856,Refunded,6.3,Customer Support,No
+RET-00523,2025-02-22,ORD-873277,Beauty,Changed mind,Marketplace,34537,Refunded,7.4,Warehouse,No
+RET-00943,2025-02-23,ORD-550246,Fashion,Damaged,Website,29746,Rejected,9.1,Returns Ops,No
+RET-00427,2025-02-23,ORD-908468,Beauty,Late delivery,Mobile App,33993,Refund Failed,4.6,Finance,No
+RET-00223,2025-02-23,ORD-551741,Sports,Wrong item,Website,18056,Refunded,3.4,Warehouse,No
+RET-00645,2025-02-23,ORD-367218,Home,Changed mind,Mobile App,19051,Refunded,5.1,Finance,No
+RET-00847,2025-02-24,ORD-567904,Beauty,Wrong item,Website,21058,Inspection Pending,3.8,Finance,No
+RET-00321,2025-02-24,ORD-547285,Sports,Wrong item,Website,19816,Refunded,6.5,Warehouse,No
+RET-01034,2025-02-24,ORD-630750,Beauty,Wrong item,Mobile App,17065,Refunded,6.4,Customer Support,No
+RET-00208,2025-02-26,ORD-330655,Home,Changed mind,Mobile App,26835,Refunded,4.8,Returns Ops,No
+RET-00470,2025-02-26,ORD-754199,Home,Wrong item,Website,10652,Refunded,8.4,Customer Support,No
+RET-00120,2025-02-26,ORD-670564,Sports,Changed mind,Website,18735,Refunded,3.7,Returns Ops,No
+RET-00326,2025-02-26,ORD-852548,Beauty,Not as described,Website,6246,Rejected,6.1,Warehouse,No
+RET-00695,2025-02-26,ORD-466798,Electronics,Size/fit,Mobile App,16298,Refunded,3.8,Finance,No
+RET-00356,2025-02-26,ORD-988976,Beauty,Not as described,Marketplace,24899,Refunded,3.9,Returns Ops,No
+RET-00895,2025-02-27,ORD-104452,Home,Late delivery,Mobile App,13078,Refund Failed,4.5,Returns Ops,No
+RET-00577,2025-02-27,ORD-380042,Fashion,Changed mind,Mobile App,32905,Inspection Pending,8.3,Returns Ops,No
+RET-01092,2025-02-28,ORD-670570,Beauty,Not as described,Marketplace,10762,Refunded,5.1,Finance,No
+RET-00702,2025-02-28,ORD-406081,Sports,Wrong item,Website,32658,Refunded,8.0,Warehouse,No
+RET-00440,2025-02-28,ORD-325760,Fashion,Late delivery,Mobile App,33897,Refunded,4.1,Returns Ops,No
+RET-00383,2025-02-28,ORD-951696,Electronics,Late delivery,Marketplace,30210,In Transit,7.0,Finance,No
+RET-00954,2025-02-28,ORD-683868,Electronics,Late delivery,Marketplace,3550,Refunded,5.2,Finance,No
+RET-00928,2025-02-28,ORD-559356,Beauty,Not as described,Marketplace,22561,Refunded,1.6,Customer Support,Yes
+RET-00932,2025-02-28,ORD-408395,Home,Size/fit,Mobile App,26914,Refunded,2.5,Customer Support,Yes
+RET-01137,2025-03-01,ORD-547244,Fashion,Damaged,Mobile App,2479,Refunded,7.1,Warehouse,No
+RET-00194,2025-03-01,ORD-883586,Electronics,Size/fit,Website,27024,Refunded,2.1,Warehouse,Yes
+RET-00829,2025-03-02,ORD-868697,Sports,Wrong item,Mobile App,20274,Inspection Pending,5.9,Returns Ops,No
+RET-00835,2025-03-02,ORD-856408,Fashion,Damaged,Marketplace,4461,Refunded,3.6,Returns Ops,No
+RET-00303,2025-03-02,ORD-757034,Sports,Size/fit,Marketplace,11795,Rejected,6.6,Customer Support,No
+RET-01162,2025-03-03,ORD-977375,Electronics,Damaged,Marketplace,4998,Refund Failed,5.1,Returns Ops,No
+RET-00996,2025-03-03,ORD-443935,Electronics,Wrong item,Website,15176,Refunded,6.4,Finance,No
+RET-00933,2025-03-03,ORD-425384,Fashion,Late delivery,Website,17795,Refunded,5.6,Warehouse,No
+RET-00673,2025-03-04,ORD-999699,Home,Size/fit,Marketplace,4079,Refunded,2.9,Customer Support,Yes
+RET-00406,2025-03-04,ORD-266347,Sports,Size/fit,Marketplace,7599,Refunded,5.9,Finance,No
+RET-00805,2025-03-04,ORD-470342,Electronics,Size/fit,Marketplace,652,Refunded,6.9,Finance,No
+RET-01122,2025-03-04,ORD-600314,Home,Changed mind,Mobile App,16187,Inspection Pending,5.6,Warehouse,No
+RET-00131,2025-03-04,ORD-292245,Electronics,Size/fit,Marketplace,23193,Refunded,9.5,Warehouse,No
+RET-00839,2025-03-04,ORD-144879,Beauty,Late delivery,Website,16638,Rejected,1.9,Customer Support,Yes
+RET-00804,2025-03-05,ORD-756719,Electronics,Changed mind,Marketplace,4333,Rejected,3.6,Customer Support,No
+RET-01072,2025-03-05,ORD-385918,Fashion,Size/fit,Website,1877,Refunded,8.9,Finance,No
+RET-00591,2025-03-05,ORD-373777,Fashion,Damaged,Marketplace,24389,Refunded,3.4,Warehouse,No
+RET-00483,2025-03-05,ORD-584998,Beauty,Not as described,Mobile App,8890,Inspection Pending,7.3,Customer Support,No
+RET-00083,2025-03-05,ORD-842396,Electronics,Not as described,Mobile App,6858,Refund Failed,3.3,Warehouse,No
+RET-00731,2025-03-06,ORD-128374,Electronics,Damaged,Website,3587,Inspection Pending,7.7,Warehouse,No
+RET-00504,2025-03-07,ORD-306957,Fashion,Wrong item,Website,24194,Refunded,3.0,Customer Support,Yes
+RET-00098,2025-03-07,ORD-598541,Beauty,Not as described,Website,27773,Refunded,4.2,Customer Support,No
+RET-00371,2025-03-07,ORD-284102,Home,Changed mind,Mobile App,17175,Refund Failed,0.5,Warehouse,Yes
+RET-00378,2025-03-07,ORD-358271,Home,Late delivery,Marketplace,27933,Inspection Pending,5.6,Returns Ops,No
+RET-01169,2025-03-07,ORD-352360,Home,Wrong item,Marketplace,23195,Refund Failed,8.1,Warehouse,No
+RET-00833,2025-03-07,ORD-499113,Home,Damaged,Mobile App,19674,Refunded,7.4,Finance,No
+RET-00774,2025-03-07,ORD-416619,Beauty,Size/fit,Marketplace,26248,Refunded,3.1,Finance,No
+RET-00970,2025-03-07,ORD-517875,Sports,Not as described,Mobile App,7859,Inspection Pending,3.0,Warehouse,Yes
+RET-00987,2025-03-07,ORD-184298,Home,Wrong item,Website,29384,Refunded,4.6,Customer Support,No
+RET-00073,2025-03-07,ORD-709177,Beauty,Damaged,Marketplace,30798,Refunded,4.8,Customer Support,No
+RET-00243,2025-03-08,ORD-359729,Sports,Changed mind,Marketplace,11212,Refunded,2.8,Returns Ops,Yes
+RET-00196,2025-03-09,ORD-474835,Fashion,Wrong item,Marketplace,18500,Inspection Pending,8.4,Finance,No
+RET-00199,2025-03-09,ORD-751049,Home,Size/fit,Website,4134,Refunded,4.3,Finance,No
+RET-00881,2025-03-10,ORD-503402,Electronics,Size/fit,Website,27261,Refunded,5.1,Warehouse,No
+RET-00609,2025-03-10,ORD-357705,Home,Changed mind,Marketplace,28905,Refunded,3.5,Warehouse,No
+RET-00522,2025-03-11,ORD-211710,Fashion,Wrong item,Mobile App,25550,Rejected,6.9,Warehouse,No
+RET-01099,2025-03-11,ORD-483316,Sports,Size/fit,Marketplace,10211,In Transit,4.8,Finance,No
+RET-00437,2025-03-12,ORD-204704,Sports,Damaged,Website,34592,Refunded,6.1,Finance,No
+RET-00822,2025-03-12,ORD-641500,Beauty,Wrong item,Marketplace,33080,Refunded,6.9,Warehouse,No
+RET-00871,2025-03-13,ORD-964093,Home,Wrong item,Website,2463,Refund Failed,3.0,Finance,Yes
+RET-00762,2025-03-13,ORD-594299,Sports,Late delivery,Marketplace,4562,Refunded,3.9,Warehouse,No
+RET-00306,2025-03-14,ORD-977065,Electronics,Damaged,Website,31934,Inspection Pending,7.1,Returns Ops,No
+RET-01067,2025-03-14,ORD-123851,Beauty,Changed mind,Mobile App,23494,Refunded,1.9,Finance,Yes
+RET-00696,2025-03-14,ORD-498985,Electronics,Not as described,Website,22490,Refunded,4.9,Returns Ops,No
+RET-01087,2025-03-15,ORD-335560,Fashion,Wrong item,Marketplace,4924,Refunded,3.5,Warehouse,No
+RET-01038,2025-03-15,ORD-856715,Beauty,Late delivery,Marketplace,5779,Rejected,5.2,Customer Support,No
+RET-00423,2025-03-15,ORD-202774,Sports,Damaged,Marketplace,33183,Refund Failed,7.3,Customer Support,No
+RET-00816,2025-03-15,ORD-608260,Fashion,Wrong item,Mobile App,16065,Refunded,3.7,Customer Support,No
+RET-00551,2025-03-17,ORD-626422,Beauty,Damaged,Mobile App,25064,Refund Failed,7.5,Customer Support,No
+RET-00417,2025-03-17,ORD-825521,Electronics,Size/fit,Marketplace,7343,Rejected,4.7,Customer Support,No
+RET-00682,2025-03-18,ORD-906294,Home,Size/fit,Marketplace,16426,Inspection Pending,7.5,Returns Ops,No
+RET-01118,2025-03-19,ORD-911160,Beauty,Wrong item,Website,16375,Refunded,7.6,Returns Ops,No
+RET-00281,2025-03-19,ORD-439894,Fashion,Size/fit,Mobile App,524,Refunded,5.8,Returns Ops,No
+RET-01065,2025-03-19,ORD-665910,Fashion,Late delivery,Marketplace,22006,Inspection Pending,6.6,Finance,No
+RET-00711,2025-03-19,ORD-504929,Fashion,Late delivery,Marketplace,29541,Refunded,3.1,Customer Support,No
+RET-00127,2025-03-19,ORD-200130,Sports,Damaged,Marketplace,30153,Refunded,3.3,Returns Ops,No
+RET-00419,2025-03-20,ORD-326836,Fashion,Not as described,Website,17176,Refunded,7.6,Finance,No
+RET-00094,2025-03-20,ORD-427325,Beauty,Late delivery,Website,2283,Refunded,7.0,Customer Support,No
+RET-00221,2025-03-20,ORD-619457,Sports,Size/fit,Website,15517,Rejected,4.7,Finance,No
+RET-00433,2025-03-21,ORD-603236,Beauty,Changed mind,Website,27450,Refunded,5.8,Returns Ops,No
+RET-00219,2025-03-21,ORD-146723,Fashion,Wrong item,Mobile App,13740,In Transit,7.0,Warehouse,No
+RET-00069,2025-03-21,ORD-741240,Electronics,Size/fit,Website,16084,Refunded,3.5,Finance,No
+RET-00493,2025-03-22,ORD-203827,Electronics,Damaged,Mobile App,26069,Refunded,5.5,Finance,No
+RET-00153,2025-03-22,ORD-885993,Fashion,Size/fit,Marketplace,15354,In Transit,6.0,Customer Support,No
+RET-00340,2025-03-23,ORD-499658,Home,Size/fit,Mobile App,23337,Refunded,5.5,Warehouse,No
+RET-00359,2025-03-23,ORD-450094,Sports,Not as described,Mobile App,29127,Refunded,3.8,Warehouse,No
+RET-00020,2025-03-23,ORD-163822,Beauty,Not as described,Mobile App,30554,Inspection Pending,4.2,Returns Ops,No
+RET-00447,2025-03-24,ORD-142958,Home,Wrong item,Marketplace,17102,Refund Failed,8.2,Returns Ops,No
+RET-00691,2025-03-24,ORD-881136,Beauty,Late delivery,Website,20800,In Transit,5.7,Returns Ops,No
+RET-00336,2025-03-24,ORD-923875,Electronics,Not as described,Marketplace,15413,In Transit,4.8,Finance,No
+RET-00362,2025-03-24,ORD-186658,Fashion,Damaged,Mobile App,30633,Refunded,4.3,Warehouse,No
+RET-00081,2025-03-24,ORD-461073,Electronics,Changed mind,Marketplace,31163,In Transit,3.5,Returns Ops,No
+RET-00158,2025-03-24,ORD-380142,Beauty,Size/fit,Marketplace,24828,Refunded,7.8,Returns Ops,No
+RET-00375,2025-03-24,ORD-466468,Home,Not as described,Website,16234,Refunded,4.7,Customer Support,No
+RET-00137,2025-03-25,ORD-238148,Beauty,Wrong item,Mobile App,10553,Refunded,3.9,Customer Support,No
+RET-00980,2025-03-25,ORD-660740,Beauty,Not as described,Marketplace,12232,Rejected,1.0,Returns Ops,Yes
+RET-00088,2025-03-25,ORD-510282,Fashion,Wrong item,Marketplace,16837,Refunded,3.0,Returns Ops,Yes
+RET-00776,2025-03-25,ORD-740524,Fashion,Wrong item,Marketplace,29879,Refund Failed,4.5,Warehouse,No
+RET-00956,2025-03-25,ORD-264073,Beauty,Damaged,Website,23955,Refunded,7.4,Warehouse,No
+RET-00311,2025-03-26,ORD-618400,Electronics,Changed mind,Mobile App,19208,Refunded,4.8,Customer Support,No
+RET-00539,2025-03-27,ORD-967465,Home,Damaged,Marketplace,3564,Refunded,5.6,Customer Support,No
+RET-00324,2025-03-27,ORD-552492,Electronics,Damaged,Website,7378,Refunded,6.7,Customer Support,No
+RET-00240,2025-03-27,ORD-249261,Home,Wrong item,Website,33327,Rejected,5.2,Finance,No
+RET-00617,2025-03-27,ORD-452842,Electronics,Late delivery,Marketplace,34837,Refunded,5.0,Finance,No
+RET-00348,2025-03-28,ORD-733521,Beauty,Size/fit,Mobile App,23022,Refunded,7.9,Warehouse,No
+RET-00620,2025-03-28,ORD-733844,Home,Not as described,Marketplace,11028,Rejected,4.5,Customer Support,No
+RET-00327,2025-03-28,ORD-819613,Fashion,Changed mind,Marketplace,9138,Inspection Pending,6.0,Warehouse,No
+RET-00631,2025-03-29,ORD-502812,Beauty,Wrong item,Marketplace,33300,Refunded,1.7,Returns Ops,Yes
+RET-00629,2025-03-29,ORD-130368,Sports,Wrong item,Marketplace,30683,Refunded,6.9,Returns Ops,No
+RET-01132,2025-03-29,ORD-133426,Electronics,Changed mind,Website,1702,Refunded,5.5,Customer Support,No
+RET-00265,2025-03-29,ORD-460682,Sports,Damaged,Marketplace,20873,Rejected,6.0,Warehouse,No
+RET-00844,2025-03-29,ORD-651926,Sports,Wrong item,Marketplace,10613,Rejected,7.3,Customer Support,No
+RET-01061,2025-03-30,ORD-482250,Electronics,Wrong item,Mobile App,9687,Refunded,4.7,Returns Ops,No
+RET-00817,2025-03-31,ORD-985166,Home,Size/fit,Website,28408,Refunded,7.3,Warehouse,No
+RET-00416,2025-03-31,ORD-259450,Beauty,Not as described,Website,5730,Refunded,0.5,Finance,Yes
+RET-00062,2025-03-31,ORD-460777,Electronics,Late delivery,Marketplace,4977,Refunded,6.2,Finance,No
+RET-01142,2025-04-01,ORD-354728,Beauty,Not as described,Mobile App,12771,Inspection Pending,2.9,Returns Ops,Yes
+RET-00049,2025-04-01,ORD-932137,Electronics,Size/fit,Marketplace,23906,Refunded,4.3,Returns Ops,No
+RET-00528,2025-04-01,ORD-679478,Home,Size/fit,Marketplace,12412,Refunded,8.0,Finance,No
+RET-00462,2025-04-01,ORD-194358,Fashion,Size/fit,Mobile App,23815,Refunded,8.0,Finance,No
+RET-00647,2025-04-01,ORD-600751,Fashion,Damaged,Marketplace,10108,Refunded,6.6,Customer Support,No
+RET-00376,2025-04-02,ORD-205749,Electronics,Damaged,Marketplace,7614,Refunded,1.6,Customer Support,Yes
+RET-00941,2025-04-02,ORD-583145,Home,Size/fit,Marketplace,31749,Refunded,1.6,Returns Ops,Yes
+RET-00854,2025-04-02,ORD-281355,Sports,Damaged,Website,16262,Refunded,5.8,Finance,No
+RET-00119,2025-04-02,ORD-943515,Beauty,Not as described,Mobile App,7159,Refunded,4.7,Finance,No
+RET-00048,2025-04-02,ORD-602828,Electronics,Late delivery,Marketplace,7881,Refunded,2.4,Finance,Yes
+RET-00818,2025-04-02,ORD-181914,Fashion,Late delivery,Marketplace,15201,Inspection Pending,6.1,Customer Support,No
+RET-00085,2025-04-03,ORD-546890,Home,Not as described,Website,18595,Refunded,6.7,Returns Ops,No
+RET-00806,2025-04-05,ORD-271355,Beauty,Changed mind,Website,12134,Rejected,6.7,Finance,No
+RET-00667,2025-04-05,ORD-789020,Home,Size/fit,Mobile App,1011,In Transit,0.5,Finance,Yes
+RET-00675,2025-04-05,ORD-852763,Sports,Size/fit,Marketplace,33043,Refunded,7.4,Finance,No
+RET-00681,2025-04-06,ORD-621206,Home,Changed mind,Marketplace,16059,Refunded,3.4,Finance,No
+RET-00657,2025-04-06,ORD-925380,Electronics,Changed mind,Website,21029,Refunded,6.4,Warehouse,No
+RET-00431,2025-04-06,ORD-482683,Fashion,Wrong item,Marketplace,19254,Refunded,5.5,Returns Ops,No
+RET-00291,2025-04-06,ORD-142008,Fashion,Late delivery,Website,4000,Refunded,4.8,Finance,No
+RET-00935,2025-04-06,ORD-489342,Electronics,Changed mind,Mobile App,20817,In Transit,4.4,Returns Ops,No
+RET-00794,2025-04-07,ORD-882050,Electronics,Changed mind,Mobile App,28851,Rejected,7.6,Warehouse,No
+RET-00463,2025-04-08,ORD-600630,Electronics,Late delivery,Mobile App,34462,Refunded,5.6,Warehouse,No
+RET-00413,2025-04-08,ORD-795276,Home,Wrong item,Mobile App,17880,Rejected,5.1,Returns Ops,No
+RET-01138,2025-04-08,ORD-812030,Electronics,Wrong item,Website,34669,Refunded,1.1,Finance,Yes
+RET-00418,2025-04-08,ORD-540124,Fashion,Size/fit,Website,5535,Refund Failed,2.4,Finance,Yes
+RET-00701,2025-04-08,ORD-837110,Electronics,Late delivery,Mobile App,1230,Refunded,5.4,Returns Ops,No
+RET-00760,2025-04-09,ORD-658701,Beauty,Size/fit,Website,17859,In Transit,6.8,Returns Ops,No
+RET-00250,2025-04-09,ORD-992341,Fashion,Size/fit,Website,34664,Refunded,6.3,Customer Support,No
+RET-01057,2025-04-09,ORD-946904,Fashion,Size/fit,Website,1334,Refunded,6.3,Finance,No
+RET-00452,2025-04-10,ORD-443230,Beauty,Wrong item,Website,3355,Refunded,7.3,Warehouse,No
+RET-01123,2025-04-10,ORD-967896,Electronics,Wrong item,Marketplace,4149,Inspection Pending,3.5,Returns Ops,No
+RET-01102,2025-04-10,ORD-580877,Sports,Not as described,Website,25801,Refunded,7.9,Finance,No
+RET-00526,2025-04-11,ORD-292409,Electronics,Late delivery,Marketplace,1232,Refunded,3.4,Returns Ops,No
+RET-01082,2025-04-11,ORD-234847,Home,Size/fit,Website,3537,Inspection Pending,2.6,Warehouse,Yes
+RET-00363,2025-04-11,ORD-415410,Sports,Late delivery,Website,14664,Inspection Pending,5.6,Returns Ops,No
+RET-00147,2025-04-12,ORD-468142,Home,Wrong item,Mobile App,15109,Inspection Pending,6.3,Finance,No
+RET-00516,2025-04-12,ORD-732225,Sports,Changed mind,Marketplace,16913,Refunded,5.9,Finance,No
+RET-00089,2025-04-12,ORD-219081,Beauty,Changed mind,Marketplace,28132,Refunded,4.7,Finance,No
+RET-00887,2025-04-12,ORD-552034,Fashion,Damaged,Marketplace,21243,Refunded,5.0,Finance,No
+RET-01021,2025-04-13,ORD-582186,Fashion,Size/fit,Mobile App,15057,In Transit,6.0,Finance,No
+RET-00608,2025-04-13,ORD-223629,Sports,Changed mind,Website,24587,Refunded,4.3,Customer Support,No
+RET-00553,2025-04-14,ORD-371525,Sports,Wrong item,Mobile App,33442,Rejected,6.3,Warehouse,No
+RET-00179,2025-04-14,ORD-843390,Home,Damaged,Website,15413,Refunded,0.8,Finance,Yes
+RET-00461,2025-04-14,ORD-146561,Electronics,Damaged,Marketplace,33993,Refunded,4.2,Returns Ops,No
+RET-00309,2025-04-14,ORD-821637,Home,Damaged,Website,1682,Rejected,4.4,Customer Support,No
+RET-01037,2025-04-15,ORD-441431,Beauty,Size/fit,Website,9756,Refunded,5.9,Warehouse,No
+RET-00386,2025-04-15,ORD-206709,Fashion,Damaged,Marketplace,27096,Refunded,5.9,Warehouse,No
+RET-00968,2025-04-15,ORD-653660,Fashion,Size/fit,Mobile App,21717,Refunded,3.4,Finance,No
+RET-00753,2025-04-16,ORD-595579,Sports,Size/fit,Mobile App,19851,Refunded,6.8,Warehouse,No
+RET-00830,2025-04-16,ORD-773254,Sports,Changed mind,Website,10731,Refunded,4.9,Customer Support,No
+RET-00282,2025-04-16,ORD-236448,Sports,Wrong item,Website,20948,Refunded,5.3,Returns Ops,No
+RET-00268,2025-04-16,ORD-854194,Beauty,Late delivery,Marketplace,25552,Refunded,0.7,Finance,Yes
+RET-00355,2025-04-17,ORD-248017,Fashion,Not as described,Marketplace,16880,Refunded,4.5,Finance,No
+RET-00879,2025-04-17,ORD-775965,Sports,Size/fit,Mobile App,25716,Rejected,7.1,Returns Ops,No
+RET-01180,2025-04-17,ORD-343867,Sports,Wrong item,Mobile App,7376,Refunded,8.2,Returns Ops,No
+RET-00173,2025-04-17,ORD-972161,Beauty,Not as described,Mobile App,33572,Refund Failed,7.2,Customer Support,No
+RET-00683,2025-04-17,ORD-686639,Fashion,Size/fit,Marketplace,16055,Rejected,6.9,Finance,No
+RET-00985,2025-04-17,ORD-364285,Electronics,Late delivery,Website,12437,Refunded,2.5,Customer Support,Yes
+RET-01048,2025-04-18,ORD-124843,Electronics,Late delivery,Website,33418,Refunded,6.3,Finance,No
+RET-00290,2025-04-18,ORD-306927,Sports,Late delivery,Mobile App,25722,Refunded,4.3,Warehouse,No
+RET-00585,2025-04-18,ORD-163845,Home,Size/fit,Mobile App,23570,Refunded,7.7,Finance,No
+RET-01164,2025-04-18,ORD-768226,Fashion,Wrong item,Mobile App,21573,Rejected,6.7,Returns Ops,No
+RET-00138,2025-04-18,ORD-154382,Fashion,Size/fit,Marketplace,9091,Refunded,4.1,Customer Support,No
+RET-00010,2025-04-18,ORD-559574,Fashion,Wrong item,Website,21304,Refunded,1.8,Customer Support,Yes
+RET-00612,2025-04-19,ORD-307352,Sports,Not as described,Mobile App,17414,Rejected,4.8,Customer Support,No
+RET-00339,2025-04-19,ORD-875106,Fashion,Damaged,Mobile App,33952,Refunded,5.4,Finance,No
+RET-00288,2025-04-19,ORD-750192,Electronics,Wrong item,Marketplace,22012,Refunded,3.1,Finance,No
+RET-01119,2025-04-19,ORD-188373,Electronics,Damaged,Website,8592,Refunded,6.1,Finance,No
+RET-00345,2025-04-19,ORD-386122,Beauty,Changed mind,Website,28233,Refunded,1.9,Returns Ops,Yes
+RET-00763,2025-04-20,ORD-310403,Electronics,Wrong item,Mobile App,20814,Refunded,2.8,Finance,Yes
+RET-00225,2025-04-20,ORD-140141,Electronics,Damaged,Mobile App,23187,Refunded,5.1,Warehouse,No
+RET-00730,2025-04-20,ORD-521750,Sports,Damaged,Website,20936,Refund Failed,6.7,Finance,No
+RET-00652,2025-04-20,ORD-824981,Sports,Size/fit,Website,25986,Refunded,2.7,Finance,Yes
+RET-00951,2025-04-20,ORD-961191,Fashion,Size/fit,Mobile App,9824,Refunded,5.6,Warehouse,No
+RET-00953,2025-04-21,ORD-897177,Sports,Changed mind,Marketplace,22389,Refunded,5.2,Warehouse,No
+RET-00597,2025-04-21,ORD-159952,Sports,Damaged,Mobile App,30579,Refund Failed,7.5,Warehouse,No
+RET-00459,2025-04-21,ORD-441445,Electronics,Changed mind,Website,12334,Rejected,4.0,Returns Ops,No
+RET-01031,2025-04-21,ORD-694504,Electronics,Wrong item,Marketplace,2638,In Transit,5.3,Customer Support,No
+RET-00254,2025-04-23,ORD-836422,Fashion,Wrong item,Website,18936,Refunded,5.2,Returns Ops,No
+RET-00524,2025-04-23,ORD-701887,Sports,Not as described,Marketplace,11999,Refunded,5.7,Returns Ops,No
+RET-00448,2025-04-24,ORD-310708,Home,Wrong item,Mobile App,722,Refunded,5.2,Warehouse,No
+RET-00672,2025-04-24,ORD-868596,Sports,Damaged,Website,19561,Refunded,8.8,Customer Support,No
+RET-00897,2025-04-24,ORD-494789,Electronics,Size/fit,Website,5169,Refunded,5.0,Returns Ops,No
+RET-00001,2025-04-24,ORD-286383,Electronics,Late delivery,Marketplace,6477,Inspection Pending,8.2,Warehouse,No
+RET-00606,2025-04-24,ORD-853368,Home,Damaged,Mobile App,7859,Inspection Pending,3.3,Finance,No
+RET-00093,2025-04-25,ORD-989694,Sports,Size/fit,Website,14360,Refunded,7.6,Finance,No
+RET-01184,2025-04-25,ORD-530444,Home,Late delivery,Mobile App,3687,Refunded,7.4,Customer Support,No
+RET-00722,2025-04-25,ORD-330640,Electronics,Not as described,Mobile App,14655,Refunded,2.2,Customer Support,Yes
+RET-01051,2025-04-25,ORD-814733,Electronics,Not as described,Website,34965,Refunded,2.3,Finance,Yes
+RET-00561,2025-04-26,ORD-990008,Beauty,Damaged,Website,9733,Refunded,4.4,Returns Ops,No
+RET-00330,2025-04-27,ORD-266387,Home,Size/fit,Mobile App,11684,Refunded,3.7,Warehouse,No
+RET-00795,2025-04-27,ORD-809142,Home,Changed mind,Mobile App,21292,Refunded,4.9,Customer Support,No
+RET-00899,2025-04-27,ORD-793350,Beauty,Size/fit,Marketplace,28754,Refunded,7.6,Finance,No
+RET-00381,2025-04-27,ORD-269053,Electronics,Damaged,Website,10869,Refunded,3.8,Returns Ops,No
+RET-00590,2025-04-27,ORD-420030,Electronics,Late delivery,Mobile App,9515,Refunded,6.1,Finance,No
+RET-00103,2025-04-28,ORD-531975,Sports,Changed mind,Website,32341,Refunded,4.6,Returns Ops,No
+RET-00023,2025-04-28,ORD-436355,Beauty,Wrong item,Website,4471,Refunded,6.3,Warehouse,No
+RET-00159,2025-04-28,ORD-785081,Beauty,Not as described,Marketplace,18409,Refunded,5.1,Returns Ops,No
+RET-00177,2025-04-28,ORD-145605,Fashion,Damaged,Mobile App,3183,Refunded,3.8,Finance,No
+RET-00896,2025-04-29,ORD-721708,Fashion,Size/fit,Mobile App,34092,Refunded,5.7,Finance,No
+RET-00924,2025-04-29,ORD-190543,Electronics,Not as described,Website,2527,Refunded,5.0,Customer Support,No
+RET-01007,2025-04-29,ORD-548747,Electronics,Not as described,Marketplace,5650,Refunded,4.3,Finance,No
+RET-00541,2025-04-30,ORD-218249,Electronics,Not as described,Mobile App,27309,Refunded,6.3,Warehouse,No
+RET-00937,2025-04-30,ORD-878552,Beauty,Damaged,Marketplace,29762,Refunded,3.5,Returns Ops,No
+RET-00318,2025-04-30,ORD-238594,Sports,Damaged,Website,25212,Refunded,5.9,Finance,No
+RET-00536,2025-04-30,ORD-545377,Beauty,Not as described,Website,33566,Refunded,4.0,Returns Ops,No
+RET-00125,2025-04-30,ORD-653829,Beauty,Size/fit,Website,28300,Refunded,5.8,Warehouse,No
+RET-00570,2025-04-30,ORD-477419,Fashion,Late delivery,Mobile App,5326,Refunded,5.4,Warehouse,No
+RET-00821,2025-04-30,ORD-453249,Electronics,Not as described,Marketplace,1899,Inspection Pending,6.3,Returns Ops,No
+RET-01133,2025-05-01,ORD-576833,Fashion,Not as described,Mobile App,2616,Refunded,6.4,Finance,No
+RET-00904,2025-05-01,ORD-434080,Electronics,Size/fit,Mobile App,16333,Inspection Pending,9.9,Finance,No
+RET-00799,2025-05-01,ORD-791683,Sports,Not as described,Website,4324,Refunded,5.7,Returns Ops,No
+RET-00852,2025-05-01,ORD-107325,Sports,Late delivery,Marketplace,7961,Refunded,6.5,Customer Support,No
+RET-00964,2025-05-01,ORD-860530,Fashion,Not as described,Marketplace,15707,Rejected,7.2,Customer Support,No
+RET-00934,2025-05-02,ORD-637925,Sports,Not as described,Marketplace,21535,Refunded,8.0,Returns Ops,No
+RET-00698,2025-05-02,ORD-272257,Sports,Changed mind,Mobile App,26056,Rejected,7.0,Customer Support,No
+RET-00898,2025-05-02,ORD-394498,Home,Not as described,Marketplace,15138,Refunded,4.8,Customer Support,No
+RET-00747,2025-05-02,ORD-471212,Sports,Late delivery,Marketplace,23769,Refunded,5.8,Returns Ops,No
+RET-00677,2025-05-03,ORD-980689,Home,Size/fit,Mobile App,30319,Rejected,7.6,Finance,No
+RET-00494,2025-05-03,ORD-516544,Home,Not as described,Marketplace,12369,Refunded,5.2,Returns Ops,No
+RET-00663,2025-05-03,ORD-406188,Sports,Not as described,Website,7754,Refunded,4.0,Customer Support,No
+RET-00161,2025-05-03,ORD-977964,Home,Wrong item,Website,12574,Refunded,2.0,Finance,Yes
+RET-00882,2025-05-03,ORD-954947,Home,Changed mind,Mobile App,29149,Refunded,4.5,Finance,No
+RET-00232,2025-05-04,ORD-149637,Fashion,Changed mind,Website,19526,Refunded,5.9,Customer Support,No
+RET-01161,2025-05-04,ORD-878149,Fashion,Not as described,Mobile App,18822,Refunded,4.6,Finance,No
+RET-00781,2025-05-05,ORD-335827,Fashion,Size/fit,Website,29369,Rejected,2.3,Returns Ops,Yes
+RET-01152,2025-05-05,ORD-205698,Beauty,Not as described,Mobile App,6612,Rejected,4.9,Warehouse,No
+RET-00949,2025-05-05,ORD-125247,Electronics,Late delivery,Website,10532,Refunded,7.2,Customer Support,No
+RET-01103,2025-05-05,ORD-551298,Home,Damaged,Website,31822,Inspection Pending,0.5,Returns Ops,Yes
+RET-00600,2025-05-05,ORD-373024,Home,Not as described,Marketplace,14877,Refunded,4.9,Customer Support,No
+RET-00391,2025-05-05,ORD-669596,Electronics,Late delivery,Mobile App,30466,In Transit,4.7,Returns Ops,No
+RET-00803,2025-05-06,ORD-444458,Sports,Changed mind,Mobile App,34745,Refund Failed,7.4,Warehouse,No
+RET-00040,2025-05-07,ORD-812701,Home,Late delivery,Marketplace,24185,Refund Failed,3.6,Returns Ops,No
+RET-00466,2025-05-07,ORD-446997,Electronics,Size/fit,Website,21636,Refunded,2.6,Finance,Yes
+RET-00314,2025-05-07,ORD-269253,Home,Late delivery,Marketplace,26975,Rejected,9.6,Customer Support,No
+RET-00998,2025-05-07,ORD-968268,Electronics,Wrong item,Mobile App,21422,Rejected,3.1,Finance,No
+RET-01151,2025-05-08,ORD-161228,Electronics,Changed mind,Mobile App,28215,Refunded,6.9,Finance,No
+RET-00045,2025-05-08,ORD-590371,Sports,Wrong item,Mobile App,33773,Inspection Pending,7.4,Returns Ops,No
+RET-00599,2025-05-08,ORD-967679,Beauty,Damaged,Website,34271,Refunded,7.5,Returns Ops,No
+RET-00791,2025-05-08,ORD-564249,Fashion,Size/fit,Marketplace,14986,Refunded,2.8,Warehouse,Yes
+RET-01108,2025-05-08,ORD-242335,Home,Changed mind,Marketplace,11172,Refund Failed,3.7,Customer Support,No
+RET-01005,2025-05-08,ORD-731622,Fashion,Size/fit,Marketplace,7271,Refund Failed,6.4,Customer Support,No
+RET-01197,2025-05-08,ORD-603461,Beauty,Late delivery,Mobile App,25354,Refund Failed,4.7,Finance,No
+RET-00428,2025-05-09,ORD-428633,Fashion,Size/fit,Marketplace,27771,Refunded,4.1,Finance,No
+RET-01196,2025-05-09,ORD-384548,Fashion,Late delivery,Website,1684,Refunded,3.8,Customer Support,No
+RET-00868,2025-05-09,ORD-643367,Home,Late delivery,Marketplace,22991,Refunded,10.2,Customer Support,No
+RET-01089,2025-05-10,ORD-142028,Electronics,Wrong item,Marketplace,20180,Refunded,7.3,Returns Ops,No
+RET-00554,2025-05-10,ORD-144074,Electronics,Wrong item,Mobile App,22068,Refunded,7.5,Warehouse,No
+RET-00036,2025-05-10,ORD-764711,Fashion,Damaged,Website,20820,Inspection Pending,3.8,Finance,No
+RET-00861,2025-05-10,ORD-702046,Electronics,Wrong item,Mobile App,20547,Refunded,5.7,Returns Ops,No
+RET-00531,2025-05-10,ORD-917268,Fashion,Late delivery,Mobile App,21886,Refunded,4.9,Finance,No
+RET-00150,2025-05-11,ORD-645837,Fashion,Changed mind,Marketplace,4738,Refunded,2.4,Customer Support,Yes
+RET-00404,2025-05-11,ORD-518844,Electronics,Wrong item,Mobile App,20290,Refunded,4.6,Customer Support,No
+RET-00464,2025-05-11,ORD-173269,Sports,Late delivery,Marketplace,9657,Refund Failed,5.5,Customer Support,No
+RET-00292,2025-05-11,ORD-581867,Home,Damaged,Website,17927,In Transit,5.4,Customer Support,No
+RET-00004,2025-05-12,ORD-788428,Fashion,Not as described,Website,19974,Refunded,6.0,Returns Ops,No
+RET-00959,2025-05-12,ORD-567312,Home,Changed mind,Mobile App,4670,Refunded,5.6,Returns Ops,No
+RET-00317,2025-05-13,ORD-198295,Beauty,Size/fit,Mobile App,11383,In Transit,4.2,Customer Support,No
+RET-00246,2025-05-13,ORD-854694,Fashion,Changed mind,Website,28312,Refund Failed,8.7,Customer Support,No
+RET-00580,2025-05-13,ORD-972718,Fashion,Wrong item,Marketplace,382,Refunded,5.9,Finance,No
+RET-01026,2025-05-13,ORD-955652,Fashion,Size/fit,Mobile App,34036,Refunded,4.6,Warehouse,No
+RET-00016,2025-05-13,ORD-417225,Electronics,Not as described,Marketplace,31965,Inspection Pending,6.3,Finance,No
+RET-00190,2025-05-14,ORD-515186,Electronics,Wrong item,Website,5762,Inspection Pending,4.9,Returns Ops,No
+RET-00011,2025-05-14,ORD-487176,Fashion,Not as described,Mobile App,25983,Refunded,4.7,Customer Support,No
+RET-00635,2025-05-14,ORD-188884,Fashion,Changed mind,Website,24873,Refunded,4.6,Returns Ops,No
+RET-00352,2025-05-14,ORD-146796,Sports,Late delivery,Marketplace,15607,Refunded,5.4,Returns Ops,No
+RET-00252,2025-05-15,ORD-981293,Electronics,Late delivery,Website,34904,Rejected,7.6,Warehouse,No
+RET-00070,2025-05-15,ORD-330285,Fashion,Damaged,Website,4139,Refunded,2.5,Customer Support,Yes
+RET-00925,2025-05-15,ORD-958548,Fashion,Late delivery,Mobile App,19897,Rejected,4.2,Finance,No
+RET-00734,2025-05-16,ORD-394731,Fashion,Size/fit,Mobile App,13232,Refunded,6.5,Returns Ops,No
+RET-00723,2025-05-16,ORD-697673,Beauty,Changed mind,Marketplace,7412,Refunded,3.1,Returns Ops,No
+RET-01131,2025-05-16,ORD-546233,Fashion,Size/fit,Mobile App,30432,Refunded,6.3,Finance,No
+RET-00044,2025-05-16,ORD-275342,Home,Late delivery,Mobile App,6695,Inspection Pending,12.2,Returns Ops,No
+RET-00555,2025-05-16,ORD-309034,Sports,Changed mind,Website,2447,Inspection Pending,2.3,Finance,Yes
+RET-00358,2025-05-16,ORD-548911,Beauty,Changed mind,Mobile App,12353,Rejected,4.5,Warehouse,No
+RET-00224,2025-05-17,ORD-184470,Electronics,Changed mind,Mobile App,8270,Refunded,4.8,Customer Support,No
+RET-00337,2025-05-17,ORD-741677,Fashion,Size/fit,Mobile App,33235,Refunded,2.3,Customer Support,Yes
+RET-00432,2025-05-17,ORD-706735,Fashion,Damaged,Marketplace,33897,In Transit,7.1,Returns Ops,No
+RET-01156,2025-05-17,ORD-607150,Beauty,Size/fit,Website,32211,Rejected,4.3,Finance,No
+RET-00623,2025-05-17,ORD-591104,Fashion,Damaged,Mobile App,18406,Rejected,9.1,Returns Ops,No
+RET-00244,2025-05-18,ORD-739882,Sports,Changed mind,Website,9652,In Transit,5.4,Customer Support,No
+RET-00963,2025-05-18,ORD-360226,Home,Changed mind,Mobile App,2503,Refunded,6.8,Warehouse,No
+RET-00653,2025-05-18,ORD-588867,Beauty,Late delivery,Mobile App,3717,Refunded,9.9,Returns Ops,No
+RET-00592,2025-05-18,ORD-167977,Beauty,Late delivery,Mobile App,15051,Refunded,2.9,Returns Ops,Yes
+RET-00957,2025-05-19,ORD-935289,Home,Not as described,Mobile App,25732,Rejected,6.1,Finance,No
+RET-00823,2025-05-19,ORD-494957,Home,Late delivery,Marketplace,19114,Rejected,6.3,Finance,No
+RET-00260,2025-05-20,ORD-279911,Electronics,Size/fit,Website,25318,Refunded,6.2,Returns Ops,No
+RET-00099,2025-05-20,ORD-782243,Beauty,Wrong item,Marketplace,18463,Refunded,7.4,Finance,No
+RET-00180,2025-05-20,ORD-827659,Beauty,Damaged,Marketplace,18931,Refund Failed,5.2,Finance,No
+RET-00206,2025-05-20,ORD-773820,Home,Wrong item,Marketplace,1700,Refunded,4.6,Finance,No
+RET-00192,2025-05-20,ORD-766441,Home,Not as described,Mobile App,6134,Refund Failed,2.9,Returns Ops,Yes
+RET-00765,2025-05-21,ORD-419148,Fashion,Wrong item,Website,7052,Inspection Pending,4.0,Customer Support,No
+RET-01059,2025-05-21,ORD-823305,Home,Not as described,Mobile App,13982,Refunded,4.9,Finance,No
+RET-01147,2025-05-21,ORD-829390,Fashion,Changed mind,Mobile App,20367,Inspection Pending,4.5,Customer Support,No
+RET-00582,2025-05-21,ORD-542222,Home,Late delivery,Mobile App,8751,Refunded,4.9,Customer Support,No
+RET-00632,2025-05-21,ORD-993156,Fashion,Not as described,Website,34644,Refunded,3.3,Customer Support,No
+RET-01129,2025-05-22,ORD-407589,Sports,Damaged,Website,26096,Refunded,5.7,Finance,No
+RET-00257,2025-05-22,ORD-898654,Beauty,Size/fit,Mobile App,6004,Rejected,0.6,Warehouse,Yes
+RET-00978,2025-05-22,ORD-419190,Home,Changed mind,Marketplace,15178,Refunded,3.6,Warehouse,No
+RET-01157,2025-05-22,ORD-113870,Beauty,Size/fit,Marketplace,16272,Refunded,8.0,Finance,No
+RET-00875,2025-05-22,ORD-859459,Sports,Changed mind,Mobile App,13520,Refunded,3.6,Returns Ops,No
+RET-00965,2025-05-22,ORD-852110,Beauty,Size/fit,Mobile App,17257,Refunded,3.2,Warehouse,No
+RET-00506,2025-05-22,ORD-303322,Beauty,Not as described,Website,6678,Refunded,7.4,Returns Ops,No
+RET-01024,2025-05-23,ORD-974716,Electronics,Not as described,Marketplace,16266,Refunded,6.0,Returns Ops,No
+RET-00034,2025-05-23,ORD-331310,Home,Size/fit,Marketplace,22968,Refunded,3.9,Returns Ops,No
+RET-00796,2025-05-23,ORD-183320,Sports,Changed mind,Mobile App,20473,Refunded,5.0,Customer Support,No
+RET-00610,2025-05-24,ORD-213716,Beauty,Not as described,Website,4446,Refunded,7.3,Returns Ops,No
+RET-00567,2025-05-24,ORD-330566,Sports,Size/fit,Mobile App,18757,Inspection Pending,4.3,Returns Ops,No
+RET-00495,2025-05-24,ORD-610863,Beauty,Not as described,Website,34188,Refunded,5.5,Customer Support,No
+RET-01191,2025-05-24,ORD-624127,Electronics,Size/fit,Mobile App,8172,Refunded,8.4,Returns Ops,No
+RET-00227,2025-05-25,ORD-694688,Sports,Wrong item,Website,14059,Refunded,4.9,Returns Ops,No
+RET-00007,2025-05-26,ORD-379983,Fashion,Wrong item,Mobile App,2364,Rejected,5.5,Finance,No
+RET-00080,2025-05-26,ORD-544784,Electronics,Late delivery,Mobile App,22253,Inspection Pending,5.9,Warehouse,No
+RET-00061,2025-05-26,ORD-317244,Electronics,Wrong item,Mobile App,25177,Refunded,3.0,Warehouse,Yes
+RET-00710,2025-05-26,ORD-757199,Beauty,Damaged,Website,31805,Refunded,6.1,Warehouse,No
+RET-00870,2025-05-27,ORD-271374,Fashion,Damaged,Mobile App,26489,Rejected,4.7,Customer Support,No
+RET-01011,2025-05-27,ORD-800584,Beauty,Size/fit,Mobile App,18122,Refunded,5.6,Finance,No
+RET-00175,2025-05-28,ORD-567777,Fashion,Changed mind,Marketplace,21408,Inspection Pending,8.3,Customer Support,No
+RET-00613,2025-05-28,ORD-212789,Sports,Late delivery,Marketplace,17245,Refunded,2.8,Returns Ops,Yes
+RET-00214,2025-05-28,ORD-385519,Fashion,Changed mind,Website,16201,Refunded,2.8,Returns Ops,Yes
+RET-00212,2025-05-28,ORD-685848,Beauty,Late delivery,Website,15589,Refunded,2.4,Warehouse,Yes
+RET-00107,2025-05-28,ORD-308431,Beauty,Changed mind,Marketplace,7975,Refunded,2.8,Warehouse,Yes
+RET-00403,2025-05-28,ORD-311942,Electronics,Size/fit,Website,28890,Refunded,6.2,Finance,No
+RET-00694,2025-05-29,ORD-327922,Fashion,Damaged,Mobile App,27296,Refunded,2.4,Warehouse,Yes
+RET-01179,2025-05-29,ORD-977111,Electronics,Size/fit,Website,30036,Refunded,4.8,Returns Ops,No
+RET-00927,2025-05-29,ORD-652195,Beauty,Damaged,Marketplace,29832,Rejected,7.4,Warehouse,No
+RET-00512,2025-05-29,ORD-330144,Beauty,Size/fit,Mobile App,13797,Refunded,3.2,Warehouse,No
+RET-00518,2025-05-29,ORD-228075,Beauty,Wrong item,Mobile App,27388,Refund Failed,5.1,Warehouse,No
+RET-00721,2025-05-30,ORD-178108,Electronics,Size/fit,Marketplace,34426,Refunded,2.0,Finance,Yes
+RET-00421,2025-05-30,ORD-349111,Electronics,Late delivery,Website,18059,Refunded,3.9,Customer Support,No
+RET-00989,2025-05-30,ORD-403257,Sports,Late delivery,Website,13239,Refunded,6.9,Warehouse,No
+RET-01105,2025-05-31,ORD-423803,Electronics,Not as described,Mobile App,8183,Rejected,2.8,Customer Support,Yes
+RET-00876,2025-06-01,ORD-239780,Electronics,Not as described,Website,19287,Refunded,8.5,Returns Ops,No
+RET-00035,2025-06-01,ORD-235700,Electronics,Wrong item,Marketplace,25255,Refund Failed,3.0,Finance,Yes
+RET-00349,2025-06-01,ORD-451813,Beauty,Not as described,Website,947,Refunded,4.5,Finance,No
+RET-00057,2025-06-03,ORD-179733,Fashion,Damaged,Website,29211,Refunded,7.8,Finance,No
+RET-00923,2025-06-03,ORD-847302,Sports,Not as described,Website,24195,Refunded,8.8,Returns Ops,No
+RET-00218,2025-06-03,ORD-387125,Home,Size/fit,Mobile App,13069,Refunded,10.2,Warehouse,No
+RET-00909,2025-06-04,ORD-791732,Fashion,Changed mind,Mobile App,13174,In Transit,1.7,Finance,Yes
+RET-00113,2025-06-04,ORD-781670,Home,Wrong item,Marketplace,32679,Refunded,1.1,Returns Ops,Yes
+RET-00725,2025-06-04,ORD-897477,Electronics,Late delivery,Marketplace,21359,Inspection Pending,4.5,Customer Support,No
+RET-00972,2025-06-05,ORD-714543,Fashion,Late delivery,Mobile App,1089,Refunded,3.4,Returns Ops,No
+RET-00441,2025-06-06,ORD-447604,Sports,Late delivery,Website,32400,Refunded,4.9,Finance,No
+RET-00758,2025-06-06,ORD-720747,Home,Changed mind,Mobile App,6793,Refunded,5.5,Customer Support,No
+RET-00636,2025-06-06,ORD-654062,Electronics,Damaged,Marketplace,13095,Refunded,4.9,Customer Support,No
+RET-00338,2025-06-07,ORD-756251,Beauty,Damaged,Mobile App,31998,Rejected,4.7,Warehouse,No
+RET-01018,2025-06-07,ORD-262881,Home,Damaged,Website,21957,Refund Failed,5.1,Warehouse,No
+RET-00646,2025-06-07,ORD-270159,Sports,Damaged,Marketplace,2255,Refunded,7.0,Warehouse,No
+RET-00718,2025-06-07,ORD-311197,Sports,Damaged,Mobile App,33848,Rejected,4.4,Returns Ops,No
+RET-00863,2025-06-07,ORD-680174,Beauty,Late delivery,Marketplace,12528,Refunded,2.7,Warehouse,Yes
+RET-01077,2025-06-08,ORD-803398,Fashion,Changed mind,Marketplace,22707,Refunded,5.3,Returns Ops,No
+RET-00756,2025-06-08,ORD-678364,Home,Damaged,Marketplace,11068,Refunded,7.5,Warehouse,No
+RET-00471,2025-06-08,ORD-415278,Home,Wrong item,Marketplace,33952,Refunded,5.6,Finance,No
+RET-01114,2025-06-09,ORD-913212,Sports,Not as described,Mobile App,26137,Refunded,2.6,Returns Ops,Yes
+RET-00733,2025-06-10,ORD-235978,Sports,Late delivery,Marketplace,7964,Rejected,3.7,Finance,No
+RET-00230,2025-06-10,ORD-531915,Beauty,Size/fit,Website,27469,Inspection Pending,7.2,Customer Support,No
+RET-00171,2025-06-10,ORD-479455,Fashion,Damaged,Website,13435,Refunded,4.8,Customer Support,No
+RET-01095,2025-06-10,ORD-400395,Sports,Not as described,Website,28230,Inspection Pending,4.7,Customer Support,No
+RET-00395,2025-06-11,ORD-740201,Electronics,Wrong item,Website,3573,Refunded,6.5,Returns Ops,No
+RET-00708,2025-06-12,ORD-196531,Sports,Wrong item,Website,18131,Inspection Pending,6.8,Warehouse,No
+RET-00843,2025-06-12,ORD-514755,Sports,Wrong item,Website,12957,Rejected,4.1,Warehouse,No
+RET-00402,2025-06-13,ORD-329092,Sports,Damaged,Marketplace,17026,Refunded,6.0,Finance,No
+RET-00688,2025-06-14,ORD-602959,Home,Not as described,Marketplace,30816,Rejected,5.0,Returns Ops,No
+RET-00191,2025-06-14,ORD-215096,Home,Changed mind,Mobile App,30314,Refund Failed,5.4,Returns Ops,No
+RET-01185,2025-06-14,ORD-389790,Home,Changed mind,Website,26389,Rejected,4.8,Finance,No
+RET-01017,2025-06-15,ORD-232300,Electronics,Damaged,Mobile App,6679,Rejected,6.7,Warehouse,No
+RET-00059,2025-06-15,ORD-207625,Sports,Late delivery,Mobile App,29117,Inspection Pending,1.0,Finance,Yes
+RET-00146,2025-06-15,ORD-874128,Sports,Size/fit,Mobile App,7431,Inspection Pending,3.5,Warehouse,No
+RET-00389,2025-06-16,ORD-126079,Fashion,Not as described,Marketplace,1380,Rejected,6.2,Returns Ops,No
+RET-00037,2025-06-16,ORD-370481,Sports,Late delivery,Website,12383,Refund Failed,1.7,Warehouse,Yes
+RET-00648,2025-06-17,ORD-528300,Beauty,Wrong item,Website,29699,Refunded,10.2,Returns Ops,No
+RET-00106,2025-06-17,ORD-497781,Fashion,Damaged,Mobile App,13323,Inspection Pending,4.4,Finance,No
+RET-00704,2025-06-18,ORD-672396,Electronics,Wrong item,Website,13978,Inspection Pending,4.0,Returns Ops,No
+RET-00807,2025-06-18,ORD-478525,Electronics,Damaged,Marketplace,8062,Refunded,4.5,Customer Support,No
+RET-00082,2025-06-18,ORD-292781,Sports,Wrong item,Mobile App,30819,Refunded,8.2,Returns Ops,No
+RET-00184,2025-06-19,ORD-322242,Beauty,Damaged,Marketplace,12044,Refunded,4.6,Finance,No
+RET-00334,2025-06-19,ORD-504043,Electronics,Size/fit,Marketplace,24672,Refunded,4.0,Finance,No
+RET-01153,2025-06-20,ORD-342753,Electronics,Damaged,Website,2782,Refunded,5.4,Returns Ops,No
+RET-00637,2025-06-20,ORD-853463,Fashion,Late delivery,Website,5892,Refunded,3.2,Warehouse,No
+RET-00450,2025-06-20,ORD-388433,Sports,Not as described,Website,14308,Refunded,6.8,Customer Support,No
+RET-00181,2025-06-20,ORD-679933,Fashion,Not as described,Mobile App,19160,Refunded,5.9,Returns Ops,No
+RET-00994,2025-06-20,ORD-825516,Electronics,Damaged,Mobile App,5026,In Transit,2.5,Finance,Yes
+RET-00072,2025-06-21,ORD-576848,Home,Wrong item,Website,21167,Refunded,4.4,Customer Support,No
+RET-00056,2025-06-21,ORD-602096,Sports,Not as described,Mobile App,32630,Refunded,0.5,Customer Support,Yes
+RET-00026,2025-06-21,ORD-692285,Beauty,Wrong item,Website,1383,Refunded,7.2,Customer Support,No
+RET-00382,2025-06-21,ORD-847158,Sports,Size/fit,Mobile App,32996,Refunded,4.7,Customer Support,No
+RET-00053,2025-06-22,ORD-310381,Beauty,Wrong item,Mobile App,2288,Inspection Pending,6.7,Warehouse,No
+RET-00656,2025-06-22,ORD-443652,Fashion,Late delivery,Marketplace,22199,In Transit,4.7,Finance,No
+RET-00412,2025-06-23,ORD-418260,Fashion,Late delivery,Website,6874,Inspection Pending,8.4,Customer Support,No
+RET-00266,2025-06-23,ORD-478262,Home,Not as described,Website,16957,Refunded,6.2,Customer Support,No
+RET-00627,2025-06-23,ORD-330119,Home,Wrong item,Website,4699,Refunded,5.0,Returns Ops,No
+RET-00960,2025-06-23,ORD-263984,Electronics,Wrong item,Marketplace,19424,Refunded,8.8,Returns Ops,No
+RET-00277,2025-06-23,ORD-843727,Beauty,Size/fit,Website,13836,Refunded,2.9,Customer Support,Yes
+RET-00625,2025-06-23,ORD-901891,Home,Damaged,Website,25791,Refunded,3.4,Customer Support,No
+RET-00662,2025-06-24,ORD-126943,Beauty,Late delivery,Website,7903,Rejected,6.5,Customer Support,No
+RET-00919,2025-06-24,ORD-293423,Sports,Late delivery,Marketplace,19717,Refunded,7.3,Customer Support,No
+RET-01030,2025-06-24,ORD-549772,Fashion,Late delivery,Mobile App,21748,Inspection Pending,4.6,Customer Support,No
+RET-01098,2025-06-24,ORD-277185,Electronics,Late delivery,Website,21652,Refunded,4.9,Warehouse,No
+RET-00162,2025-06-24,ORD-867929,Sports,Size/fit,Mobile App,2446,Inspection Pending,6.5,Returns Ops,No
+RET-00669,2025-06-24,ORD-269339,Beauty,Size/fit,Marketplace,9874,Refunded,2.9,Returns Ops,Yes
+RET-00644,2025-06-24,ORD-817547,Fashion,Late delivery,Mobile App,9619,Refunded,5.2,Returns Ops,No
+RET-00658,2025-06-24,ORD-146701,Home,Size/fit,Marketplace,28135,Refunded,5.8,Returns Ops,No
+RET-00278,2025-06-25,ORD-662335,Home,Wrong item,Website,8382,In Transit,5.6,Finance,No
+RET-00142,2025-06-25,ORD-277843,Beauty,Damaged,Marketplace,4618,Refunded,3.3,Returns Ops,No
+RET-00325,2025-06-25,ORD-546252,Fashion,Wrong item,Marketplace,33662,Refunded,5.3,Warehouse,No
+RET-00605,2025-06-25,ORD-479516,Sports,Wrong item,Website,14478,Refund Failed,7.2,Warehouse,No
+RET-00400,2025-06-25,ORD-130111,Beauty,Size/fit,Marketplace,18982,In Transit,3.5,Warehouse,No
+RET-01080,2025-06-26,ORD-298136,Electronics,Wrong item,Mobile App,14800,Refunded,3.9,Returns Ops,No
+RET-00453,2025-06-26,ORD-452474,Electronics,Not as described,Website,3740,Refunded,4.5,Finance,No
+RET-00639,2025-06-26,ORD-996442,Fashion,Changed mind,Mobile App,28568,Refund Failed,8.2,Warehouse,No
+RET-00377,2025-06-27,ORD-954958,Sports,Size/fit,Website,21678,Refunded,6.4,Warehouse,No
+RET-00293,2025-06-28,ORD-899256,Electronics,Not as described,Website,25474,Rejected,4.8,Returns Ops,No
+RET-00091,2025-06-28,ORD-115035,Home,Late delivery,Website,23880,Refunded,3.8,Returns Ops,No
+RET-00445,2025-06-28,ORD-563049,Home,Late delivery,Mobile App,23369,Rejected,4.4,Customer Support,No
+RET-01056,2025-06-28,ORD-836117,Electronics,Not as described,Marketplace,18935,In Transit,9.4,Finance,No
+RET-01079,2025-06-28,ORD-278278,Electronics,Wrong item,Website,413,Refunded,5.5,Warehouse,No
+RET-00917,2025-06-29,ORD-807470,Electronics,Size/fit,Mobile App,18583,Refunded,5.4,Finance,No
+RET-00739,2025-06-29,ORD-230591,Sports,Size/fit,Mobile App,20407,Refunded,7.7,Customer Support,No
+RET-00086,2025-06-29,ORD-807282,Home,Late delivery,Mobile App,4012,Refunded,6.2,Warehouse,No
+RET-00622,2025-06-29,ORD-926227,Sports,Size/fit,Marketplace,30011,Refunded,2.9,Warehouse,Yes
+RET-00618,2025-06-30,ORD-608707,Beauty,Size/fit,Website,14548,Refunded,5.0,Returns Ops,No
+RET-00241,2025-06-30,ORD-106345,Fashion,Not as described,Mobile App,26280,Rejected,6.2,Warehouse,No
+RET-00039,2025-06-30,ORD-935955,Fashion,Late delivery,Website,19590,In Transit,7.7,Warehouse,No
+RET-00328,2025-06-30,ORD-141050,Fashion,Late delivery,Marketplace,33040,Refunded,3.2,Finance,No
+RET-00367,2025-07-01,ORD-941293,Home,Changed mind,Marketplace,25981,Refunded,0.7,Warehouse,Yes
+RET-00772,2025-07-02,ORD-882626,Electronics,Not as described,Mobile App,18845,Refunded,6.5,Returns Ops,No
+RET-00508,2025-07-02,ORD-907315,Home,Size/fit,Mobile App,20070,Rejected,4.5,Warehouse,No
+RET-00387,2025-07-03,ORD-414950,Beauty,Not as described,Mobile App,33993,Refund Failed,5.8,Finance,No
+RET-01170,2025-07-04,ORD-165418,Electronics,Late delivery,Website,10649,Refunded,4.9,Returns Ops,No
+RET-00693,2025-07-04,ORD-247532,Sports,Changed mind,Marketplace,30350,Rejected,7.3,Finance,No
+RET-00680,2025-07-04,ORD-308593,Sports,Size/fit,Marketplace,32367,Rejected,7.4,Customer Support,No
+RET-00164,2025-07-05,ORD-770759,Electronics,Wrong item,Marketplace,20254,Inspection Pending,8.5,Finance,No
+RET-00534,2025-07-05,ORD-653400,Home,Damaged,Website,6615,Refunded,2.5,Warehouse,Yes
+RET-00042,2025-07-05,ORD-531849,Sports,Size/fit,Website,3445,Rejected,5.8,Customer Support,No
+RET-00436,2025-07-05,ORD-387252,Beauty,Late delivery,Website,28723,Refunded,6.6,Warehouse,No
+RET-01143,2025-07-06,ORD-358485,Home,Wrong item,Marketplace,4761,Refunded,1.8,Warehouse,Yes
+RET-01168,2025-07-06,ORD-265532,Electronics,Changed mind,Mobile App,24308,Refunded,6.1,Customer Support,No
+RET-00189,2025-07-06,ORD-704925,Beauty,Late delivery,Mobile App,25322,Refunded,2.6,Returns Ops,Yes
+RET-01044,2025-07-06,ORD-301609,Electronics,Wrong item,Marketplace,26941,Inspection Pending,5.8,Customer Support,No
+RET-01014,2025-07-07,ORD-987760,Fashion,Damaged,Website,9871,Refunded,3.9,Warehouse,No
+RET-00424,2025-07-07,ORD-568912,Home,Changed mind,Marketplace,4381,Refunded,5.8,Warehouse,No
+RET-00143,2025-07-08,ORD-950048,Beauty,Wrong item,Marketplace,34988,Refunded,3.7,Finance,No
+RET-00926,2025-07-09,ORD-284611,Electronics,Late delivery,Website,34555,Refunded,4.6,Warehouse,No
+RET-00484,2025-07-09,ORD-731326,Sports,Not as described,Mobile App,33459,In Transit,5.6,Customer Support,No
+RET-00846,2025-07-09,ORD-460459,Home,Wrong item,Website,20528,Refunded,5.7,Returns Ops,No
+RET-00676,2025-07-09,ORD-986056,Home,Late delivery,Marketplace,5994,Refunded,8.3,Customer Support,No
+RET-00074,2025-07-09,ORD-595691,Beauty,Changed mind,Mobile App,10739,In Transit,5.1,Finance,No
+RET-00709,2025-07-10,ORD-889440,Beauty,Wrong item,Marketplace,6664,Inspection Pending,7.9,Customer Support,No
+RET-00564,2025-07-10,ORD-959899,Beauty,Size/fit,Marketplace,14640,Refund Failed,5.8,Warehouse,No
+RET-00820,2025-07-12,ORD-434923,Fashion,Changed mind,Marketplace,11888,Refunded,4.1,Warehouse,No
+RET-00849,2025-07-12,ORD-131923,Beauty,Damaged,Mobile App,17365,Refunded,3.4,Returns Ops,No
+RET-00140,2025-07-12,ORD-744344,Fashion,Wrong item,Mobile App,26975,Refunded,5.7,Warehouse,No
+RET-01130,2025-07-12,ORD-921011,Beauty,Damaged,Website,7574,Refunded,1.3,Warehouse,Yes
+RET-00990,2025-07-12,ORD-407189,Electronics,Damaged,Marketplace,3987,Refunded,7.1,Warehouse,No
+RET-00889,2025-07-12,ORD-504444,Electronics,Damaged,Mobile App,19551,Refunded,4.2,Finance,No
+RET-01062,2025-07-13,ORD-664586,Fashion,Not as described,Marketplace,5121,In Transit,5.6,Warehouse,No
+RET-00394,2025-07-14,ORD-766239,Home,Damaged,Mobile App,29091,Refunded,6.5,Customer Support,No
+RET-00249,2025-07-14,ORD-465614,Fashion,Not as described,Mobile App,8390,Refunded,3.3,Customer Support,No
+RET-00209,2025-07-16,ORD-341007,Beauty,Late delivery,Website,12631,Refunded,8.5,Returns Ops,No
+RET-00514,2025-07-16,ORD-244792,Home,Not as described,Website,3089,Refunded,4.6,Finance,No
+RET-00911,2025-07-16,ORD-397190,Sports,Changed mind,Website,14484,Refunded,6.3,Returns Ops,No
+RET-00786,2025-07-16,ORD-896328,Electronics,Wrong item,Marketplace,1555,Rejected,8.8,Customer Support,No
+RET-00166,2025-07-17,ORD-654808,Electronics,Size/fit,Mobile App,28663,Refunded,6.2,Warehouse,No
+RET-00231,2025-07-17,ORD-248458,Electronics,Changed mind,Website,15139,Refunded,4.0,Returns Ops,No
+RET-00671,2025-07-17,ORD-301064,Fashion,Size/fit,Website,34097,Refunded,5.3,Returns Ops,No
+RET-00578,2025-07-17,ORD-537951,Fashion,Damaged,Mobile App,33952,Rejected,5.6,Finance,No
+RET-01189,2025-07-18,ORD-936267,Beauty,Size/fit,Website,34916,Refunded,7.9,Customer Support,No
+RET-00685,2025-07-18,ORD-487567,Fashion,Size/fit,Mobile App,13201,Refunded,6.2,Finance,No
+RET-00626,2025-07-19,ORD-490229,Home,Not as described,Website,12460,Refunded,1.0,Warehouse,Yes
+RET-00573,2025-07-19,ORD-188756,Beauty,Size/fit,Marketplace,12680,Rejected,2.8,Returns Ops,Yes
+RET-00649,2025-07-19,ORD-404311,Electronics,Late delivery,Website,12538,Refund Failed,5.8,Customer Support,No
+RET-00521,2025-07-20,ORD-702972,Beauty,Damaged,Mobile App,8757,Refund Failed,6.4,Returns Ops,No
+RET-00922,2025-07-21,ORD-181951,Home,Wrong item,Website,34545,Refunded,5.9,Finance,No
+RET-00426,2025-07-21,ORD-270226,Home,Late delivery,Marketplace,30588,Refunded,4.5,Returns Ops,No
+RET-00611,2025-07-21,ORD-376288,Sports,Wrong item,Mobile App,11093,Inspection Pending,6.5,Customer Support,No
+RET-00027,2025-07-22,ORD-102317,Beauty,Changed mind,Website,34701,Refunded,7.0,Warehouse,No
+RET-00858,2025-07-23,ORD-831639,Fashion,Not as described,Website,30312,Refunded,3.9,Returns Ops,No
+RET-01175,2025-07-23,ORD-552248,Beauty,Size/fit,Website,5967,In Transit,4.5,Warehouse,No
+RET-00692,2025-07-23,ORD-479488,Home,Not as described,Mobile App,24210,Refunded,7.2,Finance,No
+RET-00357,2025-07-24,ORD-387310,Home,Size/fit,Website,7375,Refunded,5.5,Returns Ops,No
+RET-00838,2025-07-24,ORD-758338,Beauty,Wrong item,Marketplace,7761,Refunded,6.8,Returns Ops,No
+RET-00814,2025-07-25,ORD-835972,Fashion,Not as described,Mobile App,13410,Refunded,5.7,Warehouse,No
+RET-00640,2025-07-25,ORD-597019,Home,Damaged,Mobile App,30770,Refunded,5.5,Finance,No
+RET-00666,2025-07-25,ORD-840904,Electronics,Changed mind,Website,595,Refunded,4.8,Returns Ops,No
+RET-00100,2025-07-27,ORD-421080,Sports,Changed mind,Mobile App,12684,Refunded,7.5,Warehouse,No
+RET-00064,2025-07-27,ORD-739978,Sports,Late delivery,Website,12429,Refund Failed,4.6,Warehouse,No
+RET-00857,2025-07-27,ORD-345596,Home,Wrong item,Mobile App,11866,Refunded,3.3,Customer Support,No
+RET-00287,2025-07-27,ORD-524218,Home,Wrong item,Mobile App,21109,In Transit,5.3,Finance,No
+RET-00482,2025-07-27,ORD-832901,Beauty,Changed mind,Website,7284,Refunded,5.4,Customer Support,No
+RET-01167,2025-07-28,ORD-263368,Fashion,Changed mind,Marketplace,20915,Rejected,2.8,Customer Support,Yes
+RET-00705,2025-07-29,ORD-245104,Home,Damaged,Website,12693,Refunded,1.1,Returns Ops,Yes
+RET-00032,2025-07-29,ORD-193223,Sports,Wrong item,Website,1054,Refunded,3.7,Finance,No
+RET-01148,2025-07-29,ORD-845900,Electronics,Wrong item,Mobile App,30750,Rejected,2.9,Finance,Yes
+RET-01171,2025-07-29,ORD-216513,Electronics,Size/fit,Website,12498,Refunded,4.0,Warehouse,No
+RET-00239,2025-07-29,ORD-769329,Beauty,Not as described,Website,4215,Refunded,4.8,Warehouse,No
+RET-00384,2025-07-29,ORD-534309,Fashion,Wrong item,Mobile App,13923,Inspection Pending,3.4,Customer Support,No
+RET-00507,2025-07-30,ORD-784162,Home,Late delivery,Website,25324,Refunded,7.4,Returns Ops,No
+RET-00890,2025-07-30,ORD-413708,Sports,Late delivery,Mobile App,6569,Rejected,3.4,Returns Ops,No
+RET-00305,2025-07-31,ORD-101242,Sports,Late delivery,Mobile App,494,Refunded,4.4,Returns Ops,No
+RET-00958,2025-07-31,ORD-836942,Beauty,Wrong item,Website,6979,Inspection Pending,2.7,Warehouse,Yes
+RET-00065,2025-08-01,ORD-290582,Fashion,Damaged,Website,25850,Refunded,2.7,Finance,Yes
+RET-00286,2025-08-01,ORD-588661,Home,Wrong item,Marketplace,27607,Refunded,7.5,Returns Ops,No
+RET-00202,2025-08-03,ORD-436996,Home,Changed mind,Marketplace,32108,Refunded,5.3,Warehouse,No
+RET-01076,2025-08-03,ORD-766369,Electronics,Changed mind,Marketplace,16822,Refunded,8.6,Customer Support,No
+RET-00228,2025-08-03,ORD-274160,Beauty,Damaged,Website,4389,Refunded,4.1,Customer Support,No
+RET-01025,2025-08-04,ORD-226571,Electronics,Late delivery,Website,8128,Refunded,2.6,Warehouse,Yes
+RET-00850,2025-08-04,ORD-415108,Electronics,Changed mind,Marketplace,32302,Inspection Pending,4.1,Warehouse,No
+RET-00444,2025-08-04,ORD-214049,Sports,Not as described,Marketplace,34363,Refunded,6.9,Warehouse,No
+RET-00008,2025-08-04,ORD-925336,Fashion,Wrong item,Marketplace,27821,Refunded,1.2,Returns Ops,Yes
+RET-00280,2025-08-05,ORD-181158,Beauty,Damaged,Marketplace,24349,Refund Failed,7.0,Warehouse,No
+RET-00931,2025-08-05,ORD-927260,Beauty,Late delivery,Marketplace,5529,Refund Failed,5.2,Customer Support,No
+RET-00865,2025-08-05,ORD-269845,Fashion,Wrong item,Marketplace,20537,Rejected,6.3,Customer Support,No
+RET-00782,2025-08-06,ORD-937211,Home,Wrong item,Mobile App,16246,Refunded,4.6,Returns Ops,No
+RET-00918,2025-08-07,ORD-517422,Home,Late delivery,Marketplace,19696,Refund Failed,8.4,Customer Support,No
+RET-00884,2025-08-07,ORD-970965,Electronics,Changed mind,Website,29396,Refunded,5.4,Returns Ops,No
+RET-01124,2025-08-07,ORD-389122,Sports,Damaged,Marketplace,6700,Refunded,3.9,Returns Ops,No
+RET-00102,2025-08-08,ORD-623188,Electronics,Wrong item,Mobile App,33247,Refunded,4.3,Warehouse,No
+RET-00948,2025-08-08,ORD-870086,Home,Size/fit,Mobile App,13073,In Transit,4.0,Returns Ops,No
+RET-00689,2025-08-08,ORD-620328,Electronics,Changed mind,Marketplace,19139,In Transit,4.9,Warehouse,No
+RET-00200,2025-08-09,ORD-572008,Sports,Not as described,Marketplace,31393,Refunded,7.8,Finance,No
+RET-00172,2025-08-09,ORD-505380,Sports,Size/fit,Marketplace,5613,Refunded,5.8,Finance,No
+RET-00210,2025-08-10,ORD-755156,Beauty,Size/fit,Mobile App,5240,Refunded,1.4,Finance,Yes
+RET-00041,2025-08-10,ORD-685514,Sports,Changed mind,Website,23185,Inspection Pending,5.1,Customer Support,No
+RET-00346,2025-08-11,ORD-680681,Sports,Damaged,Marketplace,14756,Refunded,6.7,Warehouse,No
+RET-00550,2025-08-11,ORD-412649,Beauty,Wrong item,Website,32541,In Transit,2.7,Finance,Yes
+RET-01052,2025-08-11,ORD-157956,Electronics,Late delivery,Marketplace,29808,Rejected,6.5,Customer Support,No
+RET-00237,2025-08-11,ORD-970179,Sports,Wrong item,Mobile App,2072,In Transit,4.3,Returns Ops,No
+RET-00203,2025-08-12,ORD-933846,Beauty,Damaged,Website,25171,Refunded,6.1,Customer Support,No
+RET-00743,2025-08-12,ORD-765045,Home,Damaged,Mobile App,9459,Refunded,6.1,Finance,No
+RET-00365,2025-08-12,ORD-377382,Fashion,Size/fit,Mobile App,20930,Refunded,4.3,Warehouse,No
+RET-01033,2025-08-12,ORD-660197,Sports,Size/fit,Marketplace,1838,Refunded,5.3,Finance,No
+RET-00167,2025-08-12,ORD-749465,Fashion,Changed mind,Website,15763,Rejected,4.3,Customer Support,No
+RET-00841,2025-08-12,ORD-583156,Beauty,Size/fit,Marketplace,32479,In Transit,2.1,Returns Ops,Yes
+RET-00598,2025-08-13,ORD-238673,Fashion,Wrong item,Website,32154,Refunded,8.2,Warehouse,No
+RET-01019,2025-08-13,ORD-758746,Beauty,Wrong item,Website,8609,Refunded,3.7,Returns Ops,No
+RET-01115,2025-08-13,ORD-588391,Fashion,Not as described,Mobile App,20538,Refunded,8.5,Warehouse,No
+RET-01125,2025-08-13,ORD-293318,Sports,Size/fit,Mobile App,26472,Refunded,3.9,Warehouse,No
+RET-00800,2025-08-14,ORD-846979,Home,Wrong item,Website,32838,In Transit,9.1,Finance,No
+RET-00735,2025-08-14,ORD-742074,Home,Changed mind,Marketplace,4857,Refunded,1.8,Customer Support,Yes
+RET-01188,2025-08-14,ORD-662576,Home,Wrong item,Website,33658,Inspection Pending,4.3,Returns Ops,No
+RET-01094,2025-08-14,ORD-204933,Electronics,Late delivery,Marketplace,10246,Inspection Pending,3.8,Returns Ops,No
+RET-00601,2025-08-14,ORD-125079,Beauty,Changed mind,Mobile App,33997,Rejected,6.5,Warehouse,No
+RET-01107,2025-08-14,ORD-956268,Electronics,Not as described,Mobile App,28172,Rejected,8.3,Finance,No
+RET-01010,2025-08-14,ORD-336589,Sports,Late delivery,Mobile App,26783,Refunded,6.7,Warehouse,No
+RET-00009,2025-08-15,ORD-935188,Fashion,Damaged,Mobile App,1010,Refunded,7.9,Finance,No
+RET-01181,2025-08-15,ORD-823766,Fashion,Late delivery,Website,27751,Refunded,5.0,Returns Ops,No
+RET-00827,2025-08-15,ORD-439417,Electronics,Not as described,Mobile App,9726,Refunded,7.3,Customer Support,No
+RET-00188,2025-08-16,ORD-368232,Electronics,Wrong item,Marketplace,21476,Refunded,6.5,Customer Support,No
+RET-00638,2025-08-16,ORD-193042,Electronics,Not as described,Marketplace,8561,Refunded,3.7,Customer Support,No
+RET-00976,2025-08-16,ORD-131468,Sports,Late delivery,Mobile App,9567,Refunded,3.5,Customer Support,No
+RET-00825,2025-08-17,ORD-989904,Beauty,Wrong item,Mobile App,24161,Refunded,2.3,Customer Support,Yes
+RET-00115,2025-08-17,ORD-346891,Fashion,Wrong item,Mobile App,1433,Rejected,7.2,Returns Ops,No
+RET-00981,2025-08-18,ORD-634128,Fashion,Not as described,Website,11124,Refunded,2.5,Warehouse,Yes
+RET-01074,2025-08-19,ORD-760654,Fashion,Wrong item,Website,13042,Inspection Pending,4.1,Finance,No
+RET-00686,2025-08-20,ORD-892285,Electronics,Changed mind,Website,21757,Refunded,6.2,Customer Support,No
+RET-01159,2025-08-20,ORD-772531,Electronics,Late delivery,Website,23900,Refunded,2.3,Warehouse,Yes
+RET-00604,2025-08-20,ORD-912599,Beauty,Late delivery,Website,16731,Refunded,7.9,Customer Support,No
+RET-00574,2025-08-21,ORD-832417,Beauty,Late delivery,Website,34726,Refund Failed,5.3,Finance,No
+RET-00169,2025-08-22,ORD-324930,Beauty,Wrong item,Marketplace,25242,Rejected,7.7,Warehouse,No
+RET-00264,2025-08-22,ORD-148216,Beauty,Size/fit,Website,10850,Refunded,4.9,Finance,No
+RET-00892,2025-08-23,ORD-581002,Beauty,Damaged,Website,22173,Inspection Pending,7.0,Warehouse,No
+RET-00706,2025-08-23,ORD-310883,Fashion,Not as described,Marketplace,28994,Refunded,8.1,Returns Ops,No
+RET-00112,2025-08-24,ORD-160362,Electronics,Late delivery,Marketplace,2568,Refunded,1.8,Customer Support,Yes
+RET-00087,2025-08-24,ORD-933627,Sports,Damaged,Website,33627,Refunded,6.7,Returns Ops,No
+RET-00615,2025-08-24,ORD-868131,Home,Wrong item,Marketplace,29002,Refunded,7.9,Warehouse,No
+RET-00902,2025-08-24,ORD-291347,Home,Not as described,Marketplace,19879,Inspection Pending,8.1,Returns Ops,No
+RET-00893,2025-08-24,ORD-593074,Beauty,Damaged,Mobile App,15498,Refunded,6.5,Warehouse,No
+RET-00380,2025-08-25,ORD-672430,Electronics,Size/fit,Mobile App,8902,Refunded,3.6,Returns Ops,No
+RET-00787,2025-08-25,ORD-912942,Electronics,Not as described,Mobile App,16184,Refunded,2.9,Customer Support,Yes
+RET-01116,2025-08-25,ORD-536238,Sports,Damaged,Website,30529,Refunded,7.7,Returns Ops,No
+RET-01071,2025-08-25,ORD-451168,Beauty,Not as described,Website,28718,In Transit,8.4,Finance,No
+RET-00697,2025-08-25,ORD-204682,Fashion,Late delivery,Website,13735,Refunded,3.1,Returns Ops,No
+RET-01047,2025-08-25,ORD-342461,Fashion,Size/fit,Marketplace,31881,Refunded,2.4,Returns Ops,Yes
+RET-00699,2025-08-25,ORD-400521,Beauty,Wrong item,Marketplace,17081,Refund Failed,2.3,Customer Support,Yes
+RET-00329,2025-08-26,ORD-783359,Electronics,Damaged,Mobile App,28911,Rejected,3.2,Warehouse,No
+RET-01063,2025-08-26,ORD-813844,Electronics,Not as described,Mobile App,18233,Inspection Pending,8.5,Warehouse,No
+RET-01158,2025-08-26,ORD-601738,Sports,Size/fit,Mobile App,15964,Refunded,5.4,Returns Ops,No
+RET-00319,2025-08-26,ORD-130536,Beauty,Wrong item,Website,16339,Rejected,5.6,Finance,No
+RET-00038,2025-08-26,ORD-501167,Fashion,Changed mind,Marketplace,7651,Refunded,7.6,Returns Ops,No
+RET-01016,2025-08-26,ORD-438168,Home,Changed mind,Marketplace,32320,Refunded,5.9,Customer Support,No
+RET-00499,2025-08-26,ORD-516053,Sports,Changed mind,Mobile App,22573,Refunded,5.8,Customer Support,No
+RET-00136,2025-08-26,ORD-416518,Electronics,Changed mind,Marketplace,13791,Refunded,2.5,Returns Ops,Yes
+RET-00236,2025-08-27,ORD-581996,Electronics,Damaged,Website,1362,Refunded,5.9,Warehouse,No
+RET-00233,2025-08-28,ORD-633641,Fashion,Late delivery,Marketplace,26548,Refunded,5.6,Finance,No
+RET-01166,2025-08-28,ORD-571742,Electronics,Damaged,Website,32329,In Transit,6.2,Customer Support,No
+RET-00979,2025-08-28,ORD-244287,Beauty,Not as described,Mobile App,28339,Refunded,7.9,Customer Support,No
+RET-00323,2025-08-28,ORD-273216,Sports,Changed mind,Mobile App,3295,Refunded,2.9,Finance,Yes
+RET-00707,2025-08-29,ORD-471557,Sports,Wrong item,Mobile App,34913,Refunded,4.1,Warehouse,No
+RET-00757,2025-08-29,ORD-309835,Beauty,Changed mind,Website,18245,Refunded,6.3,Customer Support,No
+RET-01104,2025-08-29,ORD-736945,Beauty,Damaged,Mobile App,17116,In Transit,3.5,Finance,No
+RET-00973,2025-08-29,ORD-992589,Home,Not as described,Mobile App,3696,In Transit,4.5,Finance,No
+RET-00163,2025-08-29,ORD-339836,Fashion,Changed mind,Mobile App,9950,In Transit,5.0,Returns Ops,No
+RET-00435,2025-08-29,ORD-203681,Home,Size/fit,Website,2868,Refunded,3.9,Warehouse,No
+RET-00392,2025-08-30,ORD-499811,Sports,Not as described,Mobile App,21795,In Transit,2.5,Customer Support,Yes
+RET-00134,2025-08-30,ORD-512529,Fashion,Late delivery,Mobile App,20027,Refunded,3.6,Finance,No
+RET-00019,2025-08-31,ORD-635394,Sports,Damaged,Mobile App,4269,Refunded,1.8,Warehouse,Yes
+RET-01111,2025-09-01,ORD-746324,Beauty,Late delivery,Marketplace,27278,Inspection Pending,5.8,Returns Ops,No
+RET-00487,2025-09-01,ORD-949225,Electronics,Not as described,Mobile App,8012,Inspection Pending,5.4,Warehouse,No
+RET-00054,2025-09-01,ORD-559118,Sports,Late delivery,Marketplace,29366,Refunded,5.1,Finance,No
+RET-00886,2025-09-01,ORD-193231,Electronics,Changed mind,Website,10571,Inspection Pending,2.3,Customer Support,Yes
+RET-00505,2025-09-02,ORD-910719,Beauty,Size/fit,Website,32259,Refunded,3.1,Customer Support,No
+RET-00055,2025-09-02,ORD-108002,Fashion,Changed mind,Website,33366,Refunded,5.1,Warehouse,No
+RET-00401,2025-09-02,ORD-667980,Electronics,Size/fit,Mobile App,16095,Refunded,4.3,Warehouse,No
+RET-00182,2025-09-02,ORD-512066,Home,Not as described,Marketplace,6274,Rejected,2.4,Finance,Yes
+RET-00294,2025-09-02,ORD-842030,Sports,Wrong item,Mobile App,3766,Refunded,4.3,Warehouse,No
+RET-00961,2025-09-02,ORD-963934,Fashion,Late delivery,Website,21394,Refunded,4.7,Customer Support,No
+RET-00587,2025-09-02,ORD-214708,Sports,Not as described,Marketplace,4557,In Transit,4.9,Returns Ops,No
+RET-00751,2025-09-04,ORD-234491,Electronics,Damaged,Marketplace,31414,Refunded,5.2,Returns Ops,No
+RET-00122,2025-09-04,ORD-856446,Fashion,Damaged,Marketplace,2736,Refunded,4.7,Returns Ops,No
+RET-00569,2025-09-04,ORD-288094,Fashion,Size/fit,Mobile App,23244,Inspection Pending,3.8,Customer Support,No
+RET-00488,2025-09-04,ORD-942786,Fashion,Wrong item,Website,22798,Refunded,6.8,Finance,No
+RET-00845,2025-09-05,ORD-409186,Home,Damaged,Mobile App,24671,Refunded,3.2,Finance,No
+RET-00408,2025-09-06,ORD-131594,Sports,Size/fit,Website,20305,Rejected,3.2,Finance,No
+RET-00492,2025-09-06,ORD-701436,Electronics,Size/fit,Marketplace,5956,Refunded,0.5,Finance,Yes
+RET-00024,2025-09-06,ORD-902653,Fashion,Damaged,Website,12919,Refund Failed,4.7,Finance,No
+RET-00500,2025-09-07,ORD-886221,Home,Size/fit,Website,24759,Refunded,1.9,Returns Ops,Yes
+RET-00497,2025-09-07,ORD-379408,Beauty,Late delivery,Marketplace,28335,Rejected,0.6,Finance,Yes
+RET-00986,2025-09-08,ORD-879031,Beauty,Late delivery,Mobile App,16398,Refund Failed,8.0,Warehouse,No
+RET-01200,2025-09-08,ORD-371399,Sports,Not as described,Mobile App,6169,Refunded,2.1,Returns Ops,Yes
+RET-00824,2025-09-08,ORD-949319,Sports,Not as described,Marketplace,27053,Refunded,5.9,Warehouse,No
+RET-00533,2025-09-08,ORD-807538,Home,Damaged,Mobile App,10321,Refunded,5.3,Finance,No
+RET-00732,2025-09-09,ORD-652271,Beauty,Changed mind,Marketplace,12486,Refunded,4.5,Warehouse,No
+RET-00248,2025-09-09,ORD-495201,Electronics,Changed mind,Marketplace,31037,Rejected,7.4,Warehouse,No
+RET-01160,2025-09-09,ORD-444414,Electronics,Changed mind,Marketplace,17701,Refunded,6.1,Customer Support,No
+RET-00761,2025-09-09,ORD-432118,Electronics,Changed mind,Marketplace,19268,Inspection Pending,4.2,Finance,No
+RET-00855,2025-09-10,ORD-983402,Home,Damaged,Marketplace,17785,Refunded,9.4,Returns Ops,No
+RET-00594,2025-09-10,ORD-478936,Fashion,Changed mind,Mobile App,31967,In Transit,4.5,Returns Ops,No
+RET-01141,2025-09-10,ORD-861106,Beauty,Late delivery,Mobile App,6113,Refunded,6.3,Returns Ops,No
+RET-00880,2025-09-10,ORD-933469,Home,Size/fit,Mobile App,19787,Refunded,6.0,Warehouse,No
+RET-00744,2025-09-11,ORD-991950,Sports,Wrong item,Mobile App,4748,Refunded,5.9,Returns Ops,No
+RET-00193,2025-09-11,ORD-738889,Sports,Damaged,Mobile App,24280,Inspection Pending,6.3,Customer Support,No
+RET-00256,2025-09-11,ORD-413954,Fashion,Wrong item,Marketplace,6268,Refunded,7.1,Warehouse,No
+RET-00003,2025-09-12,ORD-781397,Electronics,Size/fit,Marketplace,8878,Refund Failed,0.5,Customer Support,Yes
+RET-01006,2025-09-12,ORD-568616,Sports,Damaged,Mobile App,29446,Refunded,3.0,Returns Ops,Yes
+RET-00912,2025-09-12,ORD-193862,Sports,Not as described,Mobile App,15977,Refunded,4.4,Finance,No
+RET-00950,2025-09-12,ORD-547897,Electronics,Late delivery,Website,14541,Inspection Pending,1.9,Warehouse,Yes
+RET-00096,2025-09-13,ORD-610902,Beauty,Wrong item,Website,11510,Refunded,6.2,Finance,No
+RET-00602,2025-09-13,ORD-277465,Sports,Size/fit,Website,11679,Refunded,3.7,Customer Support,No
+RET-00969,2025-09-13,ORD-316715,Home,Size/fit,Website,23677,Refunded,1.9,Customer Support,Yes
+RET-00992,2025-09-13,ORD-211604,Home,Late delivery,Mobile App,13709,Refunded,2.1,Warehouse,Yes
+RET-01154,2025-09-14,ORD-253635,Home,Damaged,Marketplace,25421,Rejected,0.5,Returns Ops,Yes
+RET-01198,2025-09-14,ORD-149613,Home,Late delivery,Website,25021,Inspection Pending,3.6,Returns Ops,No
+RET-00269,2025-09-14,ORD-209964,Beauty,Changed mind,Marketplace,26742,Refunded,4.0,Warehouse,No
+RET-00342,2025-09-14,ORD-403344,Electronics,Changed mind,Website,29097,Refunded,10.7,Finance,No
+RET-00977,2025-09-15,ORD-682426,Home,Changed mind,Mobile App,1473,Refunded,3.0,Customer Support,Yes
+RET-00031,2025-09-15,ORD-603892,Electronics,Size/fit,Mobile App,8628,Refunded,9.2,Returns Ops,No
+RET-00331,2025-09-16,ORD-429176,Sports,Late delivery,Mobile App,30408,Refunded,4.2,Customer Support,No
+RET-00343,2025-09-16,ORD-126114,Home,Late delivery,Marketplace,33773,Rejected,5.1,Warehouse,No
+RET-00900,2025-09-17,ORD-889466,Sports,Changed mind,Mobile App,26331,Refunded,8.5,Customer Support,No
+RET-00790,2025-09-17,ORD-771777,Electronics,Changed mind,Mobile App,507,Refunded,6.8,Warehouse,No
+RET-01117,2025-09-17,ORD-179785,Electronics,Late delivery,Website,6764,Refund Failed,8.9,Customer Support,No
+RET-01187,2025-09-18,ORD-729562,Sports,Late delivery,Marketplace,29792,Refunded,7.9,Warehouse,No
+RET-00078,2025-09-18,ORD-590780,Beauty,Late delivery,Marketplace,18251,Refunded,4.5,Finance,No
+RET-00370,2025-09-18,ORD-780641,Beauty,Not as described,Mobile App,25589,Rejected,4.4,Customer Support,No
+RET-00767,2025-09-18,ORD-215252,Beauty,Wrong item,Mobile App,26148,In Transit,5.3,Customer Support,No
+RET-00660,2025-09-18,ORD-728344,Beauty,Not as described,Mobile App,24931,Refunded,4.7,Customer Support,No
+RET-00271,2025-09-19,ORD-594886,Fashion,Late delivery,Website,28679,Refunded,3.7,Returns Ops,No
+RET-00552,2025-09-19,ORD-333400,Home,Changed mind,Marketplace,19055,Refunded,6.1,Finance,No
+RET-01192,2025-09-19,ORD-580190,Sports,Not as described,Mobile App,3315,Refunded,2.3,Finance,Yes
+RET-00226,2025-09-19,ORD-514553,Beauty,Late delivery,Mobile App,25365,Refunded,6.8,Finance,No
+RET-00995,2025-09-20,ORD-289613,Home,Late delivery,Mobile App,33564,Refund Failed,3.5,Returns Ops,No
+RET-00195,2025-09-20,ORD-390630,Sports,Size/fit,Marketplace,28844,Refunded,5.6,Finance,No
+RET-00415,2025-09-20,ORD-272533,Beauty,Late delivery,Website,4821,Refunded,5.3,Finance,No
+RET-00586,2025-09-20,ORD-636123,Fashion,Changed mind,Mobile App,31472,Refunded,2.4,Returns Ops,Yes
+RET-00779,2025-09-20,ORD-847701,Home,Late delivery,Mobile App,30520,In Transit,7.4,Customer Support,No
+RET-00877,2025-09-21,ORD-444406,Beauty,Size/fit,Mobile App,31312,Inspection Pending,1.4,Returns Ops,Yes
+RET-00513,2025-09-21,ORD-196756,Fashion,Damaged,Marketplace,5190,Refunded,3.6,Warehouse,No
+RET-00999,2025-09-22,ORD-571913,Beauty,Changed mind,Mobile App,8135,Rejected,7.2,Finance,No
+RET-00545,2025-09-22,ORD-410523,Sports,Late delivery,Mobile App,10286,Rejected,5.0,Customer Support,No
+RET-00769,2025-09-22,ORD-635612,Sports,Late delivery,Marketplace,1344,Refunded,5.3,Returns Ops,No
+RET-00742,2025-09-23,ORD-581109,Electronics,Size/fit,Mobile App,7212,Refunded,1.7,Customer Support,Yes
+RET-00955,2025-09-23,ORD-632001,Fashion,Not as described,Website,11684,Refunded,6.6,Returns Ops,No
+RET-01090,2025-09-23,ORD-590602,Beauty,Not as described,Marketplace,10707,Refunded,7.0,Finance,No
+RET-00458,2025-09-24,ORD-907446,Fashion,Not as described,Website,20858,Refunded,8.1,Finance,No
+RET-00479,2025-09-25,ORD-326505,Home,Not as described,Mobile App,27873,Refunded,5.3,Returns Ops,No
+RET-00442,2025-09-25,ORD-891408,Fashion,Changed mind,Website,32946,Refunded,6.6,Returns Ops,No
+RET-00105,2025-09-25,ORD-419890,Sports,Wrong item,Website,22010,Refunded,6.9,Returns Ops,No
+RET-00301,2025-09-25,ORD-123010,Electronics,Changed mind,Marketplace,8144,Refunded,7.1,Customer Support,No
+RET-00310,2025-09-25,ORD-235595,Beauty,Damaged,Website,4213,In Transit,0.5,Warehouse,Yes
+RET-00883,2025-09-25,ORD-656961,Beauty,Size/fit,Website,34940,Refunded,6.4,Returns Ops,No
+RET-00759,2025-09-26,ORD-493473,Fashion,Not as described,Mobile App,12782,Refunded,4.5,Warehouse,No
+RET-00840,2025-09-26,ORD-245991,Sports,Not as described,Website,9987,Rejected,4.5,Returns Ops,No
+RET-00784,2025-09-26,ORD-346182,Beauty,Damaged,Website,10247,Rejected,4.8,Returns Ops,No
+RET-00454,2025-09-27,ORD-271312,Home,Size/fit,Marketplace,30313,Refunded,5.3,Finance,No
+RET-00455,2025-09-27,ORD-733653,Sports,Size/fit,Marketplace,19092,Inspection Pending,4.2,Warehouse,No
+RET-00176,2025-09-27,ORD-837251,Fashion,Not as described,Mobile App,15533,Refunded,3.0,Finance,Yes
+RET-00873,2025-09-27,ORD-188582,Home,Changed mind,Website,27470,Refunded,3.8,Finance,No
+RET-00929,2025-09-27,ORD-376444,Sports,Late delivery,Website,32903,Refunded,8.3,Returns Ops,No
+RET-00549,2025-09-28,ORD-435243,Fashion,Damaged,Website,14887,Refunded,5.8,Finance,No
+RET-00770,2025-09-28,ORD-539720,Sports,Size/fit,Website,4739,Refund Failed,11.2,Finance,No
+RET-01113,2025-09-28,ORD-810006,Electronics,Changed mind,Website,33338,Inspection Pending,6.4,Finance,No
+RET-01109,2025-09-28,ORD-319110,Beauty,Late delivery,Marketplace,15709,Inspection Pending,7.5,Warehouse,No
+RET-00940,2025-09-29,ORD-215095,Home,Changed mind,Website,12610,In Transit,5.7,Customer Support,No
+RET-01032,2025-09-29,ORD-232051,Electronics,Damaged,Mobile App,28672,Refunded,5.9,Finance,No
+RET-00148,2025-09-30,ORD-546835,Home,Size/fit,Mobile App,17856,Inspection Pending,5.9,Finance,No
+RET-01178,2025-10-02,ORD-923402,Beauty,Not as described,Marketplace,19445,Refunded,6.9,Returns Ops,No
+RET-01068,2025-10-02,ORD-596777,Sports,Late delivery,Website,28170,Refunded,5.1,Finance,No
+RET-00766,2025-10-02,ORD-432254,Electronics,Changed mind,Marketplace,512,Refunded,3.6,Warehouse,No
+RET-00302,2025-10-02,ORD-282656,Electronics,Wrong item,Website,30171,Rejected,6.3,Finance,No
+RET-01086,2025-10-02,ORD-951765,Sports,Size/fit,Marketplace,4119,Refunded,3.6,Warehouse,No
+RET-00967,2025-10-03,ORD-465237,Fashion,Wrong item,Website,2555,Refunded,3.1,Customer Support,No
+RET-00558,2025-10-03,ORD-973555,Home,Wrong item,Mobile App,6868,Refunded,5.2,Finance,No
+RET-01163,2025-10-04,ORD-610848,Beauty,Late delivery,Mobile App,33705,Refunded,3.3,Finance,No
+RET-00624,2025-10-04,ORD-971163,Sports,Size/fit,Website,33117,Refunded,6.4,Returns Ops,No
+RET-00583,2025-10-04,ORD-100965,Fashion,Size/fit,Mobile App,26473,Refunded,6.0,Finance,No
+RET-00619,2025-10-04,ORD-192662,Sports,Wrong item,Mobile App,22653,Refunded,5.8,Returns Ops,No
+RET-00075,2025-10-05,ORD-500588,Beauty,Wrong item,Marketplace,15568,Refunded,5.7,Customer Support,No
+RET-00614,2025-10-05,ORD-787372,Beauty,Size/fit,Marketplace,18485,Refunded,10.2,Returns Ops,No
+RET-00029,2025-10-05,ORD-873476,Beauty,Wrong item,Mobile App,28378,Refunded,7.4,Finance,No
+RET-00469,2025-10-06,ORD-295151,Fashion,Wrong item,Mobile App,26543,Refunded,2.4,Customer Support,Yes
+RET-00185,2025-10-06,ORD-741735,Sports,Changed mind,Website,4060,Refunded,6.1,Customer Support,No
+RET-00588,2025-10-06,ORD-872053,Fashion,Wrong item,Marketplace,3801,Refunded,0.5,Customer Support,Yes
+RET-00785,2025-10-06,ORD-441882,Sports,Damaged,Mobile App,16909,Refunded,3.7,Finance,No
+RET-00755,2025-10-06,ORD-959497,Beauty,Changed mind,Mobile App,7164,Inspection Pending,4.1,Warehouse,No
+RET-00315,2025-10-07,ORD-680627,Sports,Late delivery,Marketplace,1509,Refunded,6.9,Warehouse,No
+RET-00997,2025-10-07,ORD-434948,Sports,Late delivery,Website,18897,Refund Failed,5.1,Warehouse,No
+RET-00296,2025-10-08,ORD-965554,Electronics,Damaged,Mobile App,22976,Refunded,7.3,Customer Support,No
+RET-00299,2025-10-08,ORD-591603,Fashion,Not as described,Website,25024,Refunded,5.0,Warehouse,No
+RET-00562,2025-10-08,ORD-437598,Sports,Changed mind,Website,19454,Refunded,6.3,Customer Support,No
+RET-00836,2025-10-08,ORD-353214,Sports,Changed mind,Website,13510,Refunded,4.5,Customer Support,No
+RET-00467,2025-10-09,ORD-156770,Home,Wrong item,Mobile App,2295,Refunded,4.4,Customer Support,No
+RET-01182,2025-10-09,ORD-446622,Sports,Wrong item,Marketplace,26489,In Transit,2.8,Finance,Yes
+RET-00157,2025-10-10,ORD-598641,Home,Not as described,Website,17392,Refunded,6.4,Finance,No
+RET-00108,2025-10-10,ORD-424754,Electronics,Not as described,Website,3968,Refunded,3.4,Returns Ops,No
+RET-00013,2025-10-11,ORD-542753,Fashion,Wrong item,Mobile App,26718,Refunded,6.0,Returns Ops,No
+RET-00801,2025-10-11,ORD-859566,Beauty,Wrong item,Marketplace,1709,Refunded,4.7,Finance,No
+RET-00520,2025-10-12,ORD-925818,Beauty,Late delivery,Marketplace,23475,Refunded,3.9,Returns Ops,No
+RET-00741,2025-10-12,ORD-948183,Fashion,Late delivery,Mobile App,9512,In Transit,5.5,Finance,No
+RET-00509,2025-10-12,ORD-200347,Home,Damaged,Mobile App,30067,Rejected,6.3,Warehouse,No
+RET-00678,2025-10-13,ORD-361359,Home,Damaged,Website,12131,Refunded,7.1,Returns Ops,No
+RET-00364,2025-10-13,ORD-917933,Fashion,Not as described,Mobile App,8595,Inspection Pending,7.8,Returns Ops,No
+RET-00946,2025-10-13,ORD-465637,Home,Late delivery,Website,32481,Rejected,7.5,Returns Ops,No
+RET-00489,2025-10-13,ORD-717653,Home,Not as described,Mobile App,8180,Refunded,7.9,Customer Support,No
+RET-00132,2025-10-13,ORD-843781,Beauty,Damaged,Website,30880,Refunded,5.0,Warehouse,No
+RET-00724,2025-10-13,ORD-572166,Electronics,Size/fit,Marketplace,19694,Refunded,4.4,Customer Support,No
+RET-00204,2025-10-13,ORD-320022,Electronics,Size/fit,Mobile App,22212,Rejected,4.3,Warehouse,No
+RET-01039,2025-10-14,ORD-450759,Home,Wrong item,Mobile App,31440,Rejected,6.6,Customer Support,No
+RET-00411,2025-10-14,ORD-385451,Home,Changed mind,Marketplace,28541,Refunded,5.1,Returns Ops,No
+RET-00068,2025-10-14,ORD-697782,Electronics,Changed mind,Marketplace,1931,Refunded,3.5,Returns Ops,No
+RET-00006,2025-10-14,ORD-589190,Fashion,Size/fit,Mobile App,29160,Inspection Pending,1.6,Returns Ops,Yes
+RET-01093,2025-10-14,ORD-287746,Electronics,Wrong item,Mobile App,1235,Rejected,4.5,Customer Support,No
+RET-00851,2025-10-14,ORD-956600,Sports,Size/fit,Website,1020,In Transit,8.8,Returns Ops,No
+RET-00451,2025-10-15,ORD-491965,Sports,Damaged,Marketplace,30999,In Transit,6.5,Warehouse,No
+RET-00397,2025-10-15,ORD-789917,Fashion,Not as described,Marketplace,20222,Refunded,2.0,Finance,Yes
+RET-00079,2025-10-15,ORD-605595,Electronics,Wrong item,Website,11195,Refunded,4.0,Finance,No
+RET-00869,2025-10-16,ORD-718781,Home,Late delivery,Website,26188,Inspection Pending,2.6,Customer Support,Yes
+RET-01035,2025-10-16,ORD-648105,Beauty,Not as described,Mobile App,29089,Refunded,6.0,Returns Ops,No
+RET-00616,2025-10-16,ORD-178306,Electronics,Size/fit,Mobile App,20681,Refunded,6.1,Warehouse,No
+RET-01020,2025-10-16,ORD-926965,Sports,Size/fit,Website,21884,Rejected,7.4,Warehouse,No
+RET-00251,2025-10-16,ORD-822780,Electronics,Wrong item,Website,29367,Rejected,2.9,Warehouse,Yes
+RET-00543,2025-10-17,ORD-419224,Home,Wrong item,Website,3971,Refunded,7.9,Returns Ops,No
+RET-00245,2025-10-17,ORD-423621,Home,Wrong item,Website,6637,In Transit,6.8,Finance,No
+RET-00491,2025-10-18,ORD-318391,Sports,Not as described,Mobile App,11583,Refunded,8.8,Warehouse,No
+RET-00815,2025-10-18,ORD-657302,Home,Size/fit,Marketplace,21548,Refund Failed,7.8,Warehouse,No
+RET-00517,2025-10-19,ORD-859308,Fashion,Changed mind,Mobile App,24386,Refund Failed,9.1,Finance,No
+RET-01001,2025-10-19,ORD-762120,Sports,Changed mind,Mobile App,25742,Refunded,1.0,Returns Ops,Yes
+RET-00571,2025-10-19,ORD-128071,Electronics,Changed mind,Mobile App,22111,Inspection Pending,4.3,Returns Ops,No
+RET-00661,2025-10-20,ORD-580037,Fashion,Late delivery,Mobile App,14736,Refunded,9.0,Returns Ops,No
+RET-00304,2025-10-21,ORD-537609,Sports,Wrong item,Website,17683,Refunded,10.0,Customer Support,No
+RET-00864,2025-10-21,ORD-157826,Electronics,Late delivery,Website,28969,Refunded,5.5,Customer Support,No
+RET-00848,2025-10-21,ORD-631643,Sports,Changed mind,Marketplace,10506,Rejected,4.4,Finance,No
+RET-01186,2025-10-21,ORD-302481,Beauty,Wrong item,Website,22600,Refunded,4.4,Finance,No
+RET-01050,2025-10-22,ORD-439737,Fashion,Changed mind,Website,32999,Refunded,5.6,Finance,No
+RET-00022,2025-10-22,ORD-493488,Fashion,Damaged,Marketplace,29721,Refunded,2.5,Warehouse,Yes
+RET-00438,2025-10-22,ORD-704973,Beauty,Changed mind,Marketplace,18806,Refunded,8.1,Returns Ops,No
+RET-01120,2025-10-23,ORD-999597,Home,Not as described,Mobile App,18846,In Transit,2.6,Warehouse,Yes
+RET-00810,2025-10-23,ORD-380178,Fashion,Damaged,Mobile App,3425,Rejected,1.5,Customer Support,Yes
+RET-01145,2025-10-23,ORD-167070,Electronics,Wrong item,Website,25748,Refunded,8.8,Returns Ops,No
+RET-00443,2025-10-23,ORD-982182,Beauty,Late delivery,Marketplace,27944,Rejected,3.9,Returns Ops,No
+RET-00350,2025-10-24,ORD-903528,Home,Size/fit,Website,20527,Refunded,2.7,Warehouse,Yes
+RET-00575,2025-10-24,ORD-693733,Beauty,Wrong item,Marketplace,10862,Refunded,4.0,Finance,No
+RET-00665,2025-10-24,ORD-685498,Sports,Changed mind,Marketplace,6176,Inspection Pending,8.2,Customer Support,No
+RET-00478,2025-10-24,ORD-462244,Sports,Late delivery,Website,33291,Refunded,5.1,Customer Support,No
+RET-00700,2025-10-24,ORD-132698,Fashion,Size/fit,Website,8278,Refund Failed,1.1,Customer Support,Yes
+RET-00021,2025-10-25,ORD-490664,Home,Late delivery,Mobile App,5316,Inspection Pending,2.0,Returns Ops,Yes
+RET-00939,2025-10-25,ORD-546635,Electronics,Not as described,Mobile App,24497,Refunded,6.3,Customer Support,No
+RET-00714,2025-10-25,ORD-875240,Electronics,Not as described,Mobile App,13147,Refunded,7.2,Returns Ops,No
+RET-01173,2025-10-25,ORD-503281,Home,Changed mind,Marketplace,4675,Refund Failed,9.5,Finance,No
+RET-00247,2025-10-25,ORD-589485,Fashion,Damaged,Website,25059,Rejected,6.5,Finance,No
+RET-00687,2025-10-26,ORD-287538,Electronics,Changed mind,Mobile App,20361,Refunded,4.5,Finance,No
+RET-00213,2025-10-26,ORD-207417,Sports,Size/fit,Marketplace,15509,Refunded,8.8,Returns Ops,No
+RET-00052,2025-10-26,ORD-120086,Home,Wrong item,Website,14455,In Transit,6.3,Finance,No
+RET-00259,2025-10-27,ORD-633382,Sports,Wrong item,Website,33354,Inspection Pending,5.3,Finance,No
+RET-00322,2025-10-28,ORD-538797,Home,Late delivery,Website,17370,Refunded,4.9,Returns Ops,No
+RET-00859,2025-10-28,ORD-127006,Fashion,Late delivery,Website,24929,Refunded,5.7,Finance,No
+RET-00641,2025-10-29,ORD-186028,Home,Wrong item,Mobile App,34433,In Transit,4.5,Customer Support,No
+RET-00938,2025-10-30,ORD-184983,Sports,Wrong item,Marketplace,8892,Refunded,1.4,Returns Ops,Yes
+RET-00284,2025-10-30,ORD-630702,Beauty,Changed mind,Marketplace,8954,In Transit,9.7,Warehouse,No
+RET-01008,2025-10-30,ORD-759674,Home,Late delivery,Website,15266,Refunded,2.9,Warehouse,Yes
+RET-00771,2025-10-30,ORD-267471,Fashion,Wrong item,Website,31921,Refunded,5.7,Finance,No
+RET-00914,2025-10-31,ORD-720382,Beauty,Damaged,Mobile App,15852,Rejected,5.3,Finance,No
+RET-00460,2025-11-01,ORD-976938,Electronics,Size/fit,Website,8943,Refunded,5.1,Warehouse,No
+RET-00071,2025-11-01,ORD-565729,Home,Late delivery,Marketplace,9483,Rejected,4.9,Warehouse,No
+RET-00603,2025-11-01,ORD-641770,Electronics,Changed mind,Mobile App,29573,Refunded,7.9,Returns Ops,No
+RET-00360,2025-11-01,ORD-167615,Home,Changed mind,Website,3184,Refunded,6.4,Finance,No
+RET-01075,2025-11-01,ORD-674555,Fashion,Damaged,Website,28228,Refunded,3.9,Warehouse,No
+RET-00297,2025-11-02,ORD-858099,Beauty,Not as described,Marketplace,13121,Rejected,5.6,Warehouse,No
+RET-00320,2025-11-02,ORD-494413,Sports,Not as described,Mobile App,27883,In Transit,4.8,Finance,No
+RET-00050,2025-11-03,ORD-899810,Sports,Late delivery,Website,1218,Refunded,4.2,Finance,No
+RET-00267,2025-11-03,ORD-791743,Beauty,Wrong item,Website,6324,Refunded,8.8,Customer Support,No
+RET-00368,2025-11-03,ORD-794871,Home,Size/fit,Website,14109,Refunded,3.7,Finance,No
+RET-00060,2025-11-03,ORD-147587,Sports,Damaged,Marketplace,11808,Refunded,4.2,Finance,No
+RET-01097,2025-11-03,ORD-739398,Electronics,Wrong item,Mobile App,18547,Inspection Pending,6.9,Customer Support,No
+RET-00201,2025-11-04,ORD-274260,Beauty,Wrong item,Mobile App,18344,Refunded,9.7,Returns Ops,No
+RET-00921,2025-11-04,ORD-488020,Sports,Late delivery,Marketplace,19677,Rejected,8.5,Returns Ops,No
+RET-00634,2025-11-04,ORD-860706,Sports,Late delivery,Mobile App,34298,Refunded,4.3,Customer Support,No
+RET-01140,2025-11-04,ORD-749206,Beauty,Late delivery,Website,26243,Refunded,3.5,Customer Support,No
+RET-00780,2025-11-04,ORD-519435,Home,Wrong item,Marketplace,27039,Refunded,6.4,Returns Ops,No
+RET-00942,2025-11-05,ORD-272499,Fashion,Changed mind,Marketplace,6742,Refunded,3.8,Warehouse,No
+RET-00945,2025-11-06,ORD-593249,Sports,Damaged,Mobile App,25909,Refunded,6.7,Customer Support,No
+RET-01165,2025-11-06,ORD-227313,Fashion,Not as described,Website,28063,Refunded,3.0,Warehouse,Yes
+RET-00837,2025-11-06,ORD-815425,Fashion,Wrong item,Website,19888,Refunded,3.7,Returns Ops,No
+RET-00659,2025-11-07,ORD-100127,Beauty,Damaged,Marketplace,27506,Refunded,5.8,Finance,No
+RET-00165,2025-11-07,ORD-519107,Sports,Size/fit,Website,11714,Refunded,8.9,Returns Ops,No
+RET-00473,2025-11-07,ORD-208032,Fashion,Damaged,Mobile App,15046,Rejected,6.4,Warehouse,No
+RET-00425,2025-11-07,ORD-662309,Fashion,Changed mind,Website,9512,Refunded,4.8,Finance,No
+RET-00952,2025-11-07,ORD-249017,Electronics,Size/fit,Website,17493,Refunded,0.7,Warehouse,Yes
+RET-00332,2025-11-07,ORD-280594,Fashion,Late delivery,Marketplace,659,Refunded,0.5,Customer Support,Yes
+RET-00353,2025-11-07,ORD-426978,Home,Wrong item,Marketplace,29807,Rejected,7.4,Finance,No
+RET-00154,2025-11-08,ORD-336342,Electronics,Changed mind,Website,28139,Refunded,6.5,Returns Ops,No
+RET-01041,2025-11-08,ORD-490096,Electronics,Damaged,Marketplace,23289,Refunded,3.9,Returns Ops,No
+RET-00860,2025-11-08,ORD-175496,Beauty,Size/fit,Website,5222,Refunded,4.4,Warehouse,No
+RET-00834,2025-11-08,ORD-993342,Sports,Damaged,Website,34680,Refunded,4.6,Returns Ops,No
+RET-00217,2025-11-09,ORD-943015,Beauty,Changed mind,Marketplace,19502,Refunded,3.0,Returns Ops,Yes
+RET-00727,2025-11-09,ORD-474386,Electronics,Not as described,Mobile App,11365,Inspection Pending,4.0,Warehouse,No
+RET-00361,2025-11-09,ORD-271540,Fashion,Damaged,Website,25776,Refunded,10.5,Warehouse,No
+RET-00607,2025-11-10,ORD-778003,Home,Late delivery,Mobile App,14866,In Transit,6.9,Customer Support,No
+RET-00063,2025-11-10,ORD-402148,Home,Damaged,Marketplace,34729,Refunded,6.3,Warehouse,No
+RET-00856,2025-11-10,ORD-128515,Fashion,Size/fit,Website,21444,Rejected,3.0,Warehouse,Yes
+RET-00913,2025-11-11,ORD-681966,Beauty,Not as described,Mobile App,16044,Refunded,6.5,Finance,No
+RET-01069,2025-11-12,ORD-219131,Sports,Late delivery,Mobile App,16981,Refunded,3.7,Returns Ops,No
+RET-00793,2025-11-12,ORD-788915,Fashion,Not as described,Website,1608,In Transit,5.5,Finance,No
+RET-00385,2025-11-12,ORD-218692,Beauty,Wrong item,Website,18501,Rejected,6.8,Warehouse,No
+RET-01053,2025-11-12,ORD-187043,Beauty,Size/fit,Mobile App,32694,In Transit,3.2,Returns Ops,No
+RET-00745,2025-11-13,ORD-387319,Beauty,Changed mind,Marketplace,16292,Refunded,3.4,Customer Support,No
+RET-00014,2025-11-14,ORD-378835,Electronics,Not as described,Mobile App,9305,Inspection Pending,7.9,Warehouse,No
+RET-00160,2025-11-14,ORD-678389,Fashion,Size/fit,Website,2905,Refunded,2.1,Warehouse,Yes
+RET-00563,2025-11-14,ORD-448664,Electronics,Damaged,Mobile App,23191,Rejected,6.9,Warehouse,No
+RET-01101,2025-11-15,ORD-844774,Sports,Size/fit,Website,34169,In Transit,3.2,Finance,No
+RET-00449,2025-11-15,ORD-253727,Beauty,Size/fit,Marketplace,18325,Refunded,3.9,Finance,No
+RET-00565,2025-11-16,ORD-678862,Electronics,Damaged,Mobile App,10796,Rejected,4.6,Returns Ops,No
+RET-00713,2025-11-16,ORD-337086,Electronics,Size/fit,Website,18631,Refunded,4.3,Finance,No
+RET-00468,2025-11-16,ORD-955251,Beauty,Damaged,Marketplace,23719,Refunded,5.9,Warehouse,No
+RET-00263,2025-11-18,ORD-113121,Sports,Changed mind,Marketplace,4587,Refunded,8.0,Customer Support,No
+RET-00538,2025-11-18,ORD-485387,Electronics,Damaged,Marketplace,17703,In Transit,6.6,Finance,No
+RET-00170,2025-11-18,ORD-436992,Beauty,Changed mind,Marketplace,6951,Refunded,6.2,Customer Support,No
+RET-00145,2025-11-18,ORD-339679,Home,Not as described,Marketplace,22161,Refunded,3.4,Finance,No
+RET-00211,2025-11-18,ORD-461874,Sports,Late delivery,Mobile App,2762,In Transit,6.6,Returns Ops,No
+RET-00307,2025-11-18,ORD-611235,Home,Size/fit,Website,4886,In Transit,7.8,Warehouse,No
+RET-00511,2025-11-19,ORD-149090,Home,Damaged,Mobile App,13010,Rejected,8.8,Returns Ops,No
+RET-00593,2025-11-19,ORD-517008,Electronics,Changed mind,Marketplace,23932,Refunded,8.1,Returns Ops,No
+RET-00129,2025-11-20,ORD-639294,Sports,Late delivery,Marketplace,1720,Refunded,4.5,Returns Ops,No
+RET-00982,2025-11-20,ORD-270837,Beauty,Not as described,Marketplace,2046,Refunded,8.8,Customer Support,No
+RET-00486,2025-11-20,ORD-788994,Fashion,Changed mind,Mobile App,28625,Refunded,11.9,Returns Ops,No
+RET-00410,2025-11-20,ORD-171636,Sports,Changed mind,Mobile App,16694,Refunded,5.4,Returns Ops,No
+RET-01023,2025-11-21,ORD-450117,Beauty,Not as described,Website,30821,Refunded,5.9,Finance,No
+RET-00792,2025-11-21,ORD-426187,Electronics,Late delivery,Mobile App,4239,Refunded,3.7,Customer Support,No
+RET-00703,2025-11-22,ORD-268270,Beauty,Not as described,Marketplace,7636,Refunded,4.9,Finance,No
+RET-00891,2025-11-22,ORD-896788,Electronics,Not as described,Website,767,Refunded,8.2,Customer Support,No
+RET-01054,2025-11-22,ORD-934418,Home,Wrong item,Marketplace,28073,Rejected,2.4,Warehouse,Yes
+RET-00373,2025-11-22,ORD-587543,Electronics,Wrong item,Marketplace,16189,In Transit,8.7,Finance,No
+RET-00030,2025-11-23,ORD-928861,Fashion,Late delivery,Marketplace,34576,Refunded,5.8,Warehouse,No
+RET-00051,2025-11-23,ORD-913604,Fashion,Late delivery,Marketplace,3655,Refunded,6.6,Customer Support,No
+RET-01000,2025-11-23,ORD-528252,Electronics,Not as described,Marketplace,2331,Refunded,4.7,Returns Ops,No
+RET-01027,2025-11-23,ORD-714226,Electronics,Not as described,Marketplace,13154,Refunded,4.0,Returns Ops,No
+RET-01194,2025-11-24,ORD-530737,Fashion,Damaged,Website,19281,Refunded,3.7,Customer Support,No
+RET-00903,2025-11-24,ORD-862916,Beauty,Damaged,Mobile App,3379,Refunded,4.3,Returns Ops,No
+RET-01096,2025-11-25,ORD-889197,Electronics,Size/fit,Marketplace,13438,Refunded,2.9,Returns Ops,Yes
+RET-01012,2025-11-25,ORD-660611,Sports,Size/fit,Marketplace,29685,Inspection Pending,4.8,Finance,No
+RET-00809,2025-11-25,ORD-524749,Electronics,Not as described,Mobile App,11144,Refunded,5.1,Customer Support,No
+RET-00916,2025-11-25,ORD-965598,Beauty,Wrong item,Website,28886,Refunded,8.6,Finance,No
+RET-01040,2025-11-25,ORD-197800,Beauty,Changed mind,Mobile App,8346,In Transit,7.7,Returns Ops,No
+RET-00130,2025-11-25,ORD-934446,Electronics,Not as described,Website,1194,Refunded,5.4,Returns Ops,No
+RET-00907,2025-11-25,ORD-347842,Fashion,Damaged,Marketplace,13188,Refunded,7.0,Returns Ops,No
+RET-00149,2025-11-25,ORD-268052,Fashion,Not as described,Website,9523,Refunded,6.0,Finance,No
+RET-00295,2025-11-25,ORD-267805,Beauty,Not as described,Mobile App,8206,Rejected,6.0,Returns Ops,No
+RET-00076,2025-11-26,ORD-195634,Electronics,Damaged,Website,4303,Refunded,4.8,Returns Ops,No
+RET-00139,2025-11-26,ORD-150000,Sports,Damaged,Website,17201,Inspection Pending,4.4,Customer Support,No
+RET-01174,2025-11-26,ORD-911873,Beauty,Changed mind,Mobile App,16865,Refunded,7.1,Customer Support,No
+RET-00222,2025-11-26,ORD-692127,Home,Late delivery,Marketplace,8211,Refunded,7.1,Returns Ops,No
+RET-01088,2025-11-27,ORD-282399,Fashion,Changed mind,Mobile App,32001,Refunded,5.8,Warehouse,No
+RET-00920,2025-11-27,ORD-488700,Home,Changed mind,Marketplace,1639,Inspection Pending,3.1,Returns Ops,No
+RET-01139,2025-11-27,ORD-720997,Beauty,Not as described,Marketplace,12012,Refunded,4.3,Warehouse,No
+RET-00118,2025-11-28,ORD-225395,Home,Wrong item,Mobile App,14526,Refunded,3.5,Finance,No
+RET-00379,2025-11-28,ORD-459075,Fashion,Size/fit,Website,17586,In Transit,1.0,Warehouse,Yes
+RET-01195,2025-11-28,ORD-125574,Beauty,Damaged,Website,3239,Inspection Pending,4.6,Customer Support,No
+RET-00272,2025-11-28,ORD-212595,Home,Not as described,Marketplace,27671,Refunded,5.6,Finance,No
+RET-00783,2025-11-29,ORD-771888,Fashion,Size/fit,Marketplace,11448,Refunded,6.5,Finance,No
+RET-00650,2025-11-29,ORD-218191,Sports,Not as described,Marketplace,10235,Refunded,7.7,Customer Support,No
+RET-01073,2025-11-29,ORD-796022,Fashion,Wrong item,Mobile App,32776,Refunded,4.2,Warehouse,No
+RET-01078,2025-11-29,ORD-479113,Home,Not as described,Mobile App,10467,Refunded,4.3,Returns Ops,No
+RET-01193,2025-11-29,ORD-570468,Sports,Changed mind,Website,17168,Refunded,8.3,Finance,No
+RET-00472,2025-11-30,ORD-415625,Fashion,Not as described,Marketplace,30193,Refunded,8.9,Finance,No
+RET-00414,2025-12-01,ORD-498187,Home,Size/fit,Marketplace,20971,Refunded,2.5,Customer Support,Yes
+RET-00422,2025-12-02,ORD-410874,Sports,Damaged,Website,5980,Inspection Pending,2.6,Returns Ops,Yes
+RET-00525,2025-12-02,ORD-585198,Fashion,Size/fit,Website,26490,Refunded,2.6,Customer Support,Yes
+RET-01064,2025-12-02,ORD-561537,Beauty,Changed mind,Marketplace,13801,Rejected,3.2,Returns Ops,No
+RET-00369,2025-12-02,ORD-202215,Sports,Size/fit,Marketplace,22560,Refunded,6.3,Returns Ops,No
+RET-00012,2025-12-03,ORD-881937,Fashion,Late delivery,Marketplace,4244,Rejected,7.9,Finance,No
+RET-00819,2025-12-03,ORD-510601,Sports,Late delivery,Website,20312,Refunded,4.0,Warehouse,No
+RET-00547,2025-12-03,ORD-166686,Home,Damaged,Marketplace,26409,Refunded,7.0,Finance,No
+RET-00944,2025-12-03,ORD-839176,Home,Not as described,Mobile App,22880,Refunded,2.8,Returns Ops,Yes
+RET-00754,2025-12-03,ORD-202058,Fashion,Size/fit,Website,2351,Rejected,1.0,Finance,Yes
+RET-00187,2025-12-03,ORD-302809,Electronics,Size/fit,Marketplace,7613,Refunded,3.5,Returns Ops,No
+RET-00274,2025-12-03,ORD-320830,Fashion,Wrong item,Marketplace,591,Refunded,5.3,Customer Support,No
+RET-00726,2025-12-04,ORD-794277,Sports,Changed mind,Mobile App,4100,Refunded,4.9,Finance,No
+RET-00135,2025-12-04,ORD-299563,Electronics,Wrong item,Website,12919,Refunded,5.0,Warehouse,No
+RET-00117,2025-12-04,ORD-840004,Home,Changed mind,Website,2727,Refunded,4.7,Returns Ops,No
+RET-00152,2025-12-04,ORD-666824,Sports,Wrong item,Marketplace,27356,Refunded,2.4,Returns Ops,Yes
+RET-00501,2025-12-04,ORD-673617,Sports,Size/fit,Mobile App,2228,Rejected,7.7,Returns Ops,No
+RET-00253,2025-12-05,ORD-583285,Sports,Late delivery,Website,25522,In Transit,5.0,Returns Ops,No
+RET-00556,2025-12-05,ORD-277050,Home,Late delivery,Marketplace,6087,Refunded,13.2,Finance,No
+RET-00808,2025-12-05,ORD-725160,Sports,Wrong item,Website,16593,Refunded,2.4,Returns Ops,Yes
+RET-00300,2025-12-06,ORD-888567,Beauty,Not as described,Website,29029,Refunded,4.4,Returns Ops,No
+RET-00874,2025-12-06,ORD-276538,Sports,Changed mind,Marketplace,32605,Refunded,5.2,Finance,No
+RET-00717,2025-12-06,ORD-869581,Home,Wrong item,Mobile App,13336,Refunded,5.7,Returns Ops,No
+RET-00670,2025-12-06,ORD-363282,Home,Late delivery,Mobile App,19441,Refund Failed,7.2,Finance,No
+RET-00261,2025-12-07,ORD-835827,Fashion,Changed mind,Marketplace,14515,Refunded,8.6,Customer Support,No
+RET-00962,2025-12-07,ORD-291254,Home,Late delivery,Marketplace,421,Refunded,4.0,Warehouse,No
+RET-00775,2025-12-07,ORD-104189,Home,Wrong item,Website,24266,Refunded,2.9,Finance,Yes
+RET-00674,2025-12-07,ORD-303504,Sports,Late delivery,Marketplace,24567,Refunded,0.5,Customer Support,Yes
+RET-01045,2025-12-07,ORD-511709,Fashion,Changed mind,Mobile App,29315,Refunded,1.3,Customer Support,Yes
+RET-01149,2025-12-08,ORD-165346,Beauty,Late delivery,Mobile App,27118,Refunded,5.2,Returns Ops,No
+RET-00746,2025-12-08,ORD-658683,Home,Size/fit,Website,31578,Inspection Pending,5.7,Returns Ops,No
+RET-00853,2025-12-08,ORD-353497,Beauty,Damaged,Mobile App,6747,Rejected,8.2,Finance,No
+RET-00906,2025-12-08,ORD-774563,Sports,Late delivery,Website,27105,Refunded,2.4,Finance,Yes
+RET-00312,2025-12-09,ORD-446070,Beauty,Changed mind,Website,26326,Inspection Pending,5.3,Returns Ops,No
+RET-01144,2025-12-09,ORD-136074,Sports,Wrong item,Mobile App,1268,Refunded,9.0,Customer Support,No
+RET-00496,2025-12-09,ORD-963483,Electronics,Damaged,Marketplace,33308,Refunded,6.4,Returns Ops,No
+RET-00719,2025-12-10,ORD-252866,Sports,Not as described,Marketplace,19408,Rejected,6.7,Warehouse,No
+RET-00197,2025-12-10,ORD-175450,Beauty,Changed mind,Website,13302,Refunded,7.4,Returns Ops,No
+RET-00690,2025-12-10,ORD-824264,Sports,Damaged,Website,5435,Refunded,4.2,Finance,No
+RET-00002,2025-12-11,ORD-285839,Fashion,Wrong item,Mobile App,5702,Refund Failed,5.9,Finance,No
+RET-00589,2025-12-11,ORD-498690,Sports,Size/fit,Mobile App,30366,Rejected,5.9,Customer Support,No
+RET-00457,2025-12-11,ORD-286831,Sports,Size/fit,Website,23479,Refunded,4.2,Warehouse,No
+RET-00155,2025-12-12,ORD-900208,Fashion,Damaged,Mobile App,25402,Refunded,0.5,Warehouse,Yes
+RET-00831,2025-12-12,ORD-430004,Fashion,Not as described,Website,23749,In Transit,9.2,Warehouse,No
+RET-00983,2025-12-13,ORD-605236,Fashion,Not as described,Mobile App,20882,Refunded,6.1,Customer Support,No
+RET-00144,2025-12-14,ORD-784484,Home,Changed mind,Marketplace,3643,Refunded,5.8,Returns Ops,No
+RET-00398,2025-12-15,ORD-262883,Sports,Damaged,Marketplace,16409,Refunded,9.9,Finance,No
+RET-00477,2025-12-15,ORD-754083,Fashion,Late delivery,Marketplace,24413,In Transit,3.2,Warehouse,No
+RET-00420,2025-12-15,ORD-672073,Beauty,Changed mind,Website,19310,Refunded,9.4,Finance,No
+RET-00066,2025-12-15,ORD-283024,Electronics,Damaged,Mobile App,5377,Refund Failed,2.6,Finance,Yes
+RET-00905,2025-12-16,ORD-399336,Beauty,Size/fit,Mobile App,28465,Refunded,6.9,Returns Ops,No
+RET-00532,2025-12-16,ORD-852030,Electronics,Size/fit,Marketplace,23794,Inspection Pending,3.1,Customer Support,No
+RET-00894,2025-12-17,ORD-374976,Fashion,Not as described,Website,10390,Inspection Pending,10.5,Customer Support,No
+RET-00813,2025-12-17,ORD-237588,Beauty,Changed mind,Mobile App,3501,Refund Failed,6.8,Finance,No
+RET-00242,2025-12-17,ORD-598668,Electronics,Changed mind,Mobile App,33568,Refunded,5.0,Customer Support,No
+RET-01190,2025-12-18,ORD-231886,Electronics,Damaged,Marketplace,31543,Refunded,6.6,Customer Support,No
+RET-00557,2025-12-18,ORD-974832,Beauty,Late delivery,Marketplace,4727,Refund Failed,9.8,Returns Ops,No
+RET-01043,2025-12-18,ORD-943459,Beauty,Size/fit,Website,26332,In Transit,4.2,Customer Support,No
+RET-00519,2025-12-18,ORD-638696,Electronics,Wrong item,Mobile App,1020,Refunded,7.6,Finance,No
+RET-00104,2025-12-19,ORD-423818,Sports,Damaged,Website,19300,Refunded,2.9,Warehouse,Yes
+RET-00407,2025-12-19,ORD-509804,Sports,Damaged,Mobile App,21303,Rejected,1.8,Finance,Yes
+RET-01003,2025-12-19,ORD-301941,Home,Wrong item,Mobile App,12189,Rejected,6.1,Warehouse,No
+RET-00993,2025-12-19,ORD-892665,Home,Changed mind,Website,20975,Inspection Pending,5.9,Returns Ops,No
+RET-00729,2025-12-20,ORD-283635,Home,Wrong item,Mobile App,14462,Refunded,5.8,Returns Ops,No
+RET-00058,2025-12-20,ORD-921972,Home,Wrong item,Marketplace,33642,Inspection Pending,9.0,Warehouse,No
+RET-00930,2025-12-21,ORD-371322,Electronics,Not as described,Website,4232,Refunded,3.1,Customer Support,No
+RET-00351,2025-12-21,ORD-943776,Sports,Late delivery,Mobile App,7946,Refunded,0.5,Returns Ops,Yes
+RET-00344,2025-12-21,ORD-827400,Beauty,Late delivery,Website,3683,In Transit,6.9,Finance,No
+RET-00527,2025-12-21,ORD-162151,Sports,Size/fit,Mobile App,29252,Refunded,1.3,Warehouse,Yes
+RET-00515,2025-12-21,ORD-267551,Home,Not as described,Marketplace,21729,Refunded,4.6,Customer Support,No
+RET-00888,2025-12-21,ORD-795004,Electronics,Wrong item,Mobile App,11010,Rejected,1.2,Warehouse,Yes
+RET-00018,2025-12-22,ORD-600619,Home,Not as described,Marketplace,9530,Refunded,2.3,Warehouse,Yes
+RET-00429,2025-12-22,ORD-964814,Home,Wrong item,Marketplace,4218,Refunded,6.8,Warehouse,No
+RET-00654,2025-12-23,ORD-500740,Beauty,Changed mind,Website,19856,Refunded,4.7,Warehouse,No
+RET-00908,2025-12-23,ORD-206142,Fashion,Wrong item,Website,21701,Rejected,3.1,Returns Ops,No
+RET-00643,2025-12-24,ORD-551882,Beauty,Late delivery,Mobile App,32604,Refunded,6.4,Warehouse,No
+RET-00114,2025-12-24,ORD-919638,Beauty,Size/fit,Mobile App,18061,Refunded,6.1,Customer Support,No
+RET-01110,2025-12-24,ORD-151637,Fashion,Not as described,Marketplace,6648,Refunded,1.4,Returns Ops,Yes
+RET-00388,2025-12-24,ORD-840195,Beauty,Damaged,Mobile App,21212,Refunded,6.8,Customer Support,No
+RET-00033,2025-12-24,ORD-841812,Sports,Not as described,Marketplace,494,Refunded,2.3,Returns Ops,Yes
+RET-00276,2025-12-24,ORD-737113,Home,Damaged,Marketplace,27934,Refunded,2.5,Warehouse,Yes
+RET-00101,2025-12-25,ORD-975806,Beauty,Late delivery,Mobile App,13974,Inspection Pending,4.7,Finance,No
+RET-00867,2025-12-25,ORD-405043,Sports,Wrong item,Website,15828,Inspection Pending,2.4,Finance,Yes
+RET-00490,2025-12-25,ORD-748555,Fashion,Size/fit,Website,25277,Refunded,5.7,Customer Support,No
+RET-00434,2025-12-26,ORD-799540,Fashion,Size/fit,Marketplace,13018,Refunded,5.7,Warehouse,No
+RET-01066,2025-12-26,ORD-977677,Electronics,Damaged,Website,19109,Refunded,3.6,Customer Support,No
+RET-00984,2025-12-27,ORD-753555,Beauty,Wrong item,Website,21206,Rejected,7.6,Finance,No
+RET-00736,2025-12-27,ORD-471312,Electronics,Not as described,Mobile App,5102,Inspection Pending,5.9,Returns Ops,No
+RET-00446,2025-12-27,ORD-638147,Home,Size/fit,Marketplace,4473,Refunded,6.3,Finance,No
+RET-00560,2025-12-27,ORD-669879,Fashion,Late delivery,Marketplace,30714,In Transit,4.0,Warehouse,No
+RET-00798,2025-12-28,ORD-829995,Home,Wrong item,Mobile App,16024,Refunded,4.1,Finance,No
+RET-00396,2025-12-28,ORD-133786,Fashion,Damaged,Website,7265,Refunded,7.4,Finance,No
+RET-00198,2025-12-29,ORD-377887,Home,Changed mind,Mobile App,2925,Rejected,7.8,Finance,No
+RET-01146,2025-12-29,ORD-796337,Sports,Late delivery,Marketplace,28717,Refunded,11.0,Returns Ops,No
+RET-01121,2025-12-29,ORD-220473,Beauty,Late delivery,Mobile App,24033,Refunded,5.6,Customer Support,No
+RET-00156,2025-12-29,ORD-374050,Electronics,Wrong item,Marketplace,25858,Refunded,5.3,Warehouse,No
+RET-00910,2025-12-30,ORD-153535,Sports,Wrong item,Mobile App,19674,Refunded,5.7,Returns Ops,No
+RET-00684,2025-12-30,ORD-116559,Home,Wrong item,Marketplace,19374,Refunded,4.3,Returns Ops,No
+RET-01029,2025-12-30,ORD-103788,Fashion,Late delivery,Mobile App,6941,In Transit,4.9,Finance,No
+RET-01036,2025-12-30,ORD-124513,Fashion,Size/fit,Website,10758,Refunded,7.7,Customer Support,No
+RET-01128,2025-12-31,ORD-622369,Fashion,Damaged,Mobile App,28640,Refunded,6.1,Finance,No
+RET-00262,2025-12-31,ORD-924834,Sports,Not as described,Marketplace,15392,In Transit,3.7,Finance,No
